@@ -1272,6 +1272,21 @@ button:focus-visible {
 
 const CLAVE_CORRECTA = "GRANDILOCUENCIA";
 
+// Vibraciones configurables (milisegundos).
+// Cada número es duración; los valores alternados son pausas.
+const VIBRACION_CLAVE_CORRECTA = [200];
+const VIBRACION_DIPLOMA_ENTREGADO = [200, 60, 200];
+
+function vibrarDispositivo(patron) {
+    try {
+        if (typeof navigator !== "undefined" && typeof navigator.vibrate === "function") {
+            navigator.vibrate(patron);
+        }
+    } catch (error) {
+        console.log("La vibración no está disponible en este dispositivo.", error);
+    }
+}
+
 const AUDIOS = {
 
     felicitaciones: "felicitaciones.mp3",
@@ -1437,6 +1452,11 @@ function mostrarPantalla(id, audio = null) {
 
     document.getElementById(id).classList.add("activa");
 
+    // Una vibración al llegar a la pantalla final de entrega del diploma.
+    if (id === "pantalla5") {
+        vibrarDispositivo(VIBRACION_DIPLOMA_ENTREGADO);
+    }
+
     audioActual.pause();
     audioActual.currentTime = 0;
     audioActual.onended = null;
@@ -1596,6 +1616,9 @@ document.getElementById("botonVerificar").addEventListener("click", () => {
     }
 
     mensajeError.classList.remove("visible");
+
+    // Confirmación háptica al ingresar correctamente la clave de 15 letras.
+    vibrarDispositivo(VIBRACION_CLAVE_CORRECTA);
 
     reiniciarDatosDiploma();
 
