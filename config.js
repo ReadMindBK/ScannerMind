@@ -331,7 +331,7 @@ personajesES.forEach((nombre, i) => {
     objetivo.page = "./assets/mito_book/CM/CM30.html";
   }
 
-  objetivos.push(objetivo);
+objetivos[objetivo.index] = objetivo;
 });
 
 /* =========================================================
@@ -413,7 +413,7 @@ especialesES.forEach((nombre, i) => {
   }
 
 
-  objetivos.push(objetivo);
+objetivos[objetivo.index] = objetivo;
 
 });
 
@@ -595,7 +595,7 @@ personajesEN.forEach((nombre, i) => {
     objetivo.page = "./assets/mito_book/INGLES/CM/CM30.html";
   }
 
-  objetivos.push(objetivo);
+objetivos[objetivo.index] = objetivo;
 });
 
 /* 7 CONTENIDOS ESPECIALES EN INGLÉS: ÍNDICES 67 AL 73 */
@@ -671,7 +671,7 @@ especialesEN.forEach((nombre, i) => {
     objetivo.page = "./assets/mito_book/INGLES/CM_musica/index.html";
   }
 
-  objetivos.push(objetivo);
+objetivos[objetivo.index] = objetivo;
 
 });
 
