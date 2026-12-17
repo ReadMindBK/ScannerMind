@@ -1,4 +1,3 @@
-
 /*
 ====================================================================
 CONFIGURACIÓN READMIND — ARCHIVOS .MIND Y PERSONAJES
@@ -419,10 +418,9 @@ especialesES.forEach((nombre, i) => {
 });
 
 
-
 /* 30 PERSONAJES EN INGLÉS: ÍNDICES 37 AL 66 */
 personajesEN.forEach((nombre, i) => {
-  objetivos.push({
+  const objetivo = {
     file: "targets.mind",
     index: 37 + i,
     name: nombre,
@@ -431,167 +429,167 @@ personajesEN.forEach((nombre, i) => {
       "We found it! Discover its history and its secret.",
     image: `./assets/mito/${38 + i}.jpg`,
     url: urlContenido
-  });
+  };
 
  /* DATOS DE AUDIO INGLES   XXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXX*/
-  if (i === 37) {
+  if (i === 0) {
     objetivo.cover = "./assets/mito_book/INGLES/CM/CM_portada1.png";
     objetivo.audio = "./assets/mito_book/INGLES/CM/CM_audio1.mp3";
     objetivo.page = "./assets/mito_book/INGLES/CM/CM1.html";
   }
 
-  if (i === 38) {
+  if (i === 1) {
     objetivo.cover = "./assets/mito_book/INGLES/CM/CM_portada2.png";
     objetivo.audio = "./assets/mito_book/INGLES/CM/CM_audio2.mp3";
     objetivo.page = "./assets/mito_book/INGLES/CM/CM2.html";
   }
-  if (i === 39) {
+  if (i === 2) {
     objetivo.cover = "./assets/mito_book/INGLES/CM/CM_portada3.png";
     objetivo.audio = "./assets/mito_book/INGLES/CM/CM_audio3.mp3";
     objetivo.page = "./assets/mito_book/INGLES/CM/CM3.html";
   }
 
-  if (i === 40) {
+  if (i === 3) {
     objetivo.cover = "./assets/mito_book/INGLES/CM/CM_portada4.png";
     objetivo.audio = "./assets/mito_book/INGLES/CM/CM_audio4.mp3";
     objetivo.page = "./assets/mito_book/INGLES/CM/CM4.html";
   }
-  if (i === 41) {
+  if (i === 4) {
     objetivo.cover = "./assets/mito_book/INGLES/CM/CM_portada5.png";
     objetivo.audio = "./assets/mito_book/INGLES/CM/CM_audio5.mp3";
     objetivo.page = "./assets/mito_book/INGLES/CM/CM5.html";
   }
 
-  if (i === 42) {
+  if (i === 5) {
     objetivo.cover = "./assets/mito_book/INGLES/CM/CM_portada6.png";
     objetivo.audio = "./assets/mito_book/INGLES/CM/CM_audio6.mp3";
     objetivo.page = "./assets/mito_book/INGLES/CM/CM6.html";
   }
-  if (i === 43) {
+  if (i === 6) {
     objetivo.cover = "./assets/mito_book/INGLES/CM/CM_portada7.png";
     objetivo.audio = "./assets/mito_book/INGLES/CM/CM_audio7.mp3";
     objetivo.page = "./assets/mito_book/INGLES/CM/CM7.html";
   }
 
-  if (i === 44) {
+  if (i === 7) {
     objetivo.cover = "./assets/mito_book/INGLES/CM/CM_portada8.png";
     objetivo.audio = "./assets/mito_book/INGLES/CM/CM_audio8.mp3";
     objetivo.page = "./assets/mito_book/INGLES/CM/CM8.html";
   }
-  if (i === 45) {
+  if (i === 8) {
     objetivo.cover = "./assets/mito_book/INGLES/CM/CM_portada9.png";
     objetivo.audio = "./assets/mito_book/INGLES/CM/CM_audio9.mp3";
     objetivo.page = "./assets/mito_book/INGLES/CM/CM9.html";
   }
 
-  if (i === 46) {
+  if (i === 9) {
     objetivo.cover = "./assets/mito_book/INGLES/CM/CM_portada10.png";
     objetivo.audio = "./assets/mito_book/INGLES/CM/CM_audio10.mp3";
     objetivo.page = "./assets/mito_book/INGLES/CM/CM10.html";
   }
-  if (i === 47) {
+  if (i === 10) {
     objetivo.cover = "./assets/mito_book/INGLES/CM/CM_portada11.png";
     objetivo.audio = "./assets/mito_book/INGLES/CM/CM_audio11.mp3";
     objetivo.page = "./assets/mito_book/INGLES/CM/CM11.html";
   }
 
-  if (i === 48) {
+  if (i === 11) {
     objetivo.cover = "./assets/mito_book/INGLES/CM/CM_portada12.png";
     objetivo.audio = "./assets/mito_book/INGLES/CM/CM_audio12.mp3";
     objetivo.page = "./assets/mito_book/INGLES/CM/CM12.html";
   }
-  if (i === 49) {
+  if (i === 12) {
     objetivo.cover = "./assets/mito_book/INGLES/CM/CM_portada13.png";
     objetivo.audio = "./assets/mito_book/INGLES/CM/CM_audio13.mp3";
     objetivo.page = "./assets/mito_book/INGLES/CM/CM13.html";
   }
 
-  if (i === 50) {
+  if (i === 13) {
     objetivo.cover = "./assets/mito_book/INGLES/CM/CM_portada14.png";
     objetivo.audio = "./assets/mito_book/INGLES/CM/CM_audio14.mp3";
     objetivo.page = "./assets/mito_book/INGLES/CM/CM14.html";
   }
-  if (i === 51) {
+  if (i === 14) {
     objetivo.cover = "./assets/mito_book/INGLES/CM/CM_portada15.png";
     objetivo.audio = "./assets/mito_book/INGLES/CM/CM_audio15.mp3";
     objetivo.page = "./assets/mito_book/INGLES/CM/CM15.html";
   }
 
-  if (i === 52) {
+  if (i === 15) {
     objetivo.cover = "./assets/mito_book/INGLES/CM/CM_portada16.png";
     objetivo.audio = "./assets/mito_book/INGLES/CM/CM_audio16.mp3";
     objetivo.page = "./assets/mito_book/INGLES/CM/CM16.html";
   }
-  if (i === 53) {
+  if (i === 16) {
     objetivo.cover = "./assets/mito_book/INGLES/CM/CM_portada17.png";
     objetivo.audio = "./assets/mito_book/INGLES/CM/CM_audio17.mp3";
     objetivo.page = "./assets/mito_book/INGLES/CM/CM17.html";
   }
 
-  if (i === 54) {
+  if (i === 17) {
     objetivo.cover = "./assets/mito_book/INGLES/CM/CM_portada18.png";
     objetivo.audio = "./assets/mito_book/INGLES/CM/CM_audio18.mp3";
     objetivo.page = "./assets/mito_book/INGLES/CM/CM18.html";
   }
-  if (i === 55) {
+  if (i === 18) {
     objetivo.cover = "./assets/mito_book/INGLES/CM/CM_portada19.png";
     objetivo.audio = "./assets/mito_book/INGLES/CM/CM_audio19.mp3";
     objetivo.page = "./assets/mito_book/INGLES/CM/CM19.html";
   }
 
-  if (i === 56) {
+  if (i === 19) {
     objetivo.cover = "./assets/mito_book/INGLES/CM/CM_portada20.png";
     objetivo.audio = "./assets/mito_book/INGLES/CM/CM_audio20.mp3";
     objetivo.page = "./assets/mito_book/INGLES/CM/CM20.html";
   }
-  if (i === 57) {
+  if (i === 20) {
     objetivo.cover = "./assets/mito_book/INGLES/CM/CM_portada21.png";
     objetivo.audio = "./assets/mito_book/INGLES/CM/CM_audio21.mp3";
     objetivo.page = "./assets/mito_book/INGLES/CM/CM21.html";
   }
 
-  if (i === 58) {
+  if (i === 21) {
     objetivo.cover = "./assets/mito_book/INGLES/CM/CM_portada22.png";
     objetivo.audio = "./assets/mito_book/INGLES/CM/CM_audio22.mp3";
     objetivo.page = "./assets/mito_book/INGLES/CM/CM22.html";
   }
-  if (i === 59) {
+  if (i === 22) {
     objetivo.cover = "./assets/mito_book/INGLES/CM/CM_portada23.png";
     objetivo.audio = "./assets/mito_book/INGLES/CM/CM_audio23.mp3";
     objetivo.page = "./assets/mito_book/INGLES/CM/CM23.html";
   }
 
-  if (i === 60) {
+  if (i === 23) {
     objetivo.cover = "./assets/mito_book/INGLES/CM/CM_portada24.png";
     objetivo.audio = "./assets/mito_book/INGLES/CM/CM_audio24.mp3";
     objetivo.page = "./assets/mito_book/INGLES/CM/CM24.html";
   }
-  if (i === 61) {
+  if (i === 24) {
     objetivo.cover = "./assets/mito_book/INGLES/CM/CM_portada25.png";
     objetivo.audio = "./assets/mito_book/INGLES/CM/CM_audio25.mp3";
     objetivo.page = "./assets/mito_book/INGLES/CM/CM25.html";
   }
-  if (i === 62) {
+  if (i === 25) {
     objetivo.cover = "./assets/mito_book/INGLES/CM/CM_portada26.png";
     objetivo.audio = "./assets/mito_book/INGLES/CM/CM_audio26.mp3";
     objetivo.page = "./assets/mito_book/INGLES/CM/CM26.html";
   }
-  if (i === 63) {
+  if (i === 26) {
     objetivo.cover = "./assets/mito_book/INGLES/CM/CM_portada27.png";
     objetivo.audio = "./assets/mito_book/INGLES/CM/CM_audio27.mp3";
     objetivo.page = "./assets/mito_book/INGLES/CM/CM27.html";
   }
-  if (i === 64) {
+  if (i === 27) {
     objetivo.cover = "./assets/mito_book/INGLES/CM/CM_portada28.png";
     objetivo.audio = "./assets/mito_book/INGLES/CM/CM_audio28.mp3";
     objetivo.page = "./assets/mito_book/INGLES/CM/CM28.html";
   }
-  if (i === 65) {
+  if (i === 28) {
     objetivo.cover = "./assets/mito_book/INGLES/CM/CM_portada29.png";
     objetivo.audio = "./assets/mito_book/INGLES/CM/CM_audio29.mp3";
     objetivo.page = "./assets/mito_book/INGLES/CM/CM29.html";
   }
-  if (i === 66) {
+  if (i === 29) {
     objetivo.cover = "./assets/mito_book/INGLES/CM/CM_portada30.png";
     objetivo.audio = "./assets/mito_book/INGLES/CM/CM_audio30.mp3";
     objetivo.page = "./assets/mito_book/INGLES/CM/CM30.html";
@@ -602,7 +600,7 @@ personajesEN.forEach((nombre, i) => {
 
 /* 7 CONTENIDOS ESPECIALES EN INGLÉS: ÍNDICES 67 AL 73 */
 especialesEN.forEach((nombre, i) => {
-  objetivos.push({
+  const objetivo = {
     file: "targets.mind",
     index: 67 + i,
     name: nombre,
@@ -610,14 +608,15 @@ especialesEN.forEach((nombre, i) => {
     description: descripcionesEN[i],
     image: `./assets/mito/${68 + i}.jpg`,
     url: urlContenido
-  });
+  };
+
   /* =====================================================
      DATOS DE AUDIO DE LOS CONTENIDOS ESPECIALES INGLES
      ===================================================== */
 
   // ÍNDICE 67 — SECRETO
 
-  if (i === 67) {
+  if (i === 0) {
     objetivo.cover = "./assets/mito_book/INGLES/CM_secreto/portada.png";
     objetivo.audio = "./assets/mito_book/INGLES/CM_secreto/borrar.mp3";
     objetivo.audio = "./assets/mito_book/INGLES/CM_secreto/error.mp3";
@@ -626,7 +625,7 @@ especialesEN.forEach((nombre, i) => {
 
   // ÍNDICE 68 — MAPA MITOLÓGICO
 
-  if (i === 68) {
+  if (i === 1) {
     objetivo.cover = "./assets/mito_book/INGLES/CM_mapa/portada.png";
     objetivo.audio = "./assets/mito_book/INGLES/CM_mapa/audio.mp3";
     objetivo.page = "./assets/mito_book/INGLES/CM_mapa/index.html";
@@ -634,7 +633,7 @@ especialesEN.forEach((nombre, i) => {
 
   // ÍNDICE 69 — ¿SABÍAS ESTO?
 
-  if (i === 69) {
+  if (i === 2) {
     objetivo.cover = "./assets/mito_book/INGLES/CM_sabias/portada.png";
     objetivo.audio = "./assets/mito_book/INGLES/CM_sabias/audio.mp3";
     objetivo.page = "./assets/mito_book/INGLES/CM_sabias/index.html";
@@ -642,7 +641,7 @@ especialesEN.forEach((nombre, i) => {
 
   // ÍNDICE 70 — TICTAC
 
-  if (i === 70) {
+  if (i === 3) {
     objetivo.cover = "./assets/mito_book/INGLES/CM_tictac/portada.png";
     objetivo.audio = "./assets/mito_book/INGLES/CM_tictac/audio.mp3";
     objetivo.page = "./assets/mito_book/INGLES/CM_tictac/index.html";
@@ -650,7 +649,7 @@ especialesEN.forEach((nombre, i) => {
 
   // ÍNDICE 71 — EL VIAJE MITOLÓGICO
 
-  if (i === 71) {
+  if (i === 4) {
     objetivo.cover = "./assets/mito_book/INGLES/CM_juego/portada.png";
     objetivo.audio = "./assets/mito_book/INGLES/CM_juego/audio.mp3";
     objetivo.page = "./assets/mito_book/INGLES/CM_juego/index.html";
@@ -658,7 +657,7 @@ especialesEN.forEach((nombre, i) => {
 
   // ÍNDICE 72 — DICCIONARIO
 
-  if (i === 72) {
+  if (i === 5) {
     objetivo.cover = "./assets/mito_book/INGLES/CM_dic/portada.png";
     objetivo.audio = "./assets/mito_book/INGLES/CM_dic/audio.mp3";
     objetivo.page = "./assets/mito_book/INGLES/CM_dic/index.html";
@@ -666,12 +665,11 @@ especialesEN.forEach((nombre, i) => {
 
   // ÍNDICE 73 — MÚSICA
 
-  if (i === 73) {
+  if (i === 6) {
     objetivo.cover = "./assets/mito_book/INGLES/CM_musica/portada.png";
     objetivo.audio = "./assets/mito_book/INGLES/CM_musica/audio.mp3";
     objetivo.page = "./assets/mito_book/INGLES/CM_musica/index.html";
   }
-
 
   objetivos.push(objetivo);
 
