@@ -1,0 +1,2459 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>READMIND - Diploma Explorador</title>
+
+<style>
+:root {
+
+    /* =================================
+       PANTALLA INICIAL
+    ================================= */
+
+    --posicion-vertical-caja: 61%;
+    --posicion-vertical-boton-borrar: 88%;
+    --posicion-vertical-boton-verificar: 88%;
+
+    --posicion-horizontal-boton-borrar: 8.8%;
+    --posicion-horizontal-boton-verificar: 54.5%;
+
+    --ancho-boton-borrar: 36%;
+    --ancho-boton-verificar: 36%;
+
+    --ancho-caja-texto: 66%;
+    --altura-caja-texto: 5.8%;
+    --posicion-horizontal-caja: 49%;
+
+    --posicion-vertical-mensaje-error: 103%;
+    --posicion-horizontal-mensaje-error: 50%;
+
+    --altura-botones: 5.1%;
+    --tamano-texto-botones: 15px;
+
+    --ancho-mensaje-error: 45%;
+    --altura-mensaje-error: 4.5%;
+    --color-fondo-mensaje-error: #FF9682;
+    --color-texto-mensaje-error: #ffffff;
+    --tamano-texto-mensaje-error: 15px;
+    --redondeo-mensaje-error: 14px;
+
+    /* =================================
+       BOTÓN AYUDA
+    ================================= */
+
+    --ayuda-posicion-horizontal: 50%;
+    --ayuda-posicion-vertical: 97%;
+
+    --ayuda-ancho: 60%;
+    --ayuda-alto: 5.1%;
+
+    --ayuda-color-fondo: #EF916C;
+    --ayuda-color-activo: #F3B095;
+    --ayuda-color-texto: #ffffff;
+
+    --ayuda-tamano-texto: 14px;
+    --ayuda-grosor-texto: bold;
+
+    --ayuda-redondeo: 14px;
+    --ayuda-borde-grosor: 0px;
+    --ayuda-color-borde: #ffffff;
+
+    /* =================================
+       DIPLOMA 2 - CAJA DEL NOMBRE
+    ================================= */
+
+    --nombre-posicion-horizontal: 49.5%;
+    --nombre-posicion-vertical: 57%;
+
+    --nombre-ancho: 41%;
+    --nombre-alto: 5%;
+
+    --nombre-tamano-texto: 21px;
+    --nombre-color-texto: #984dca;
+    --nombre-color-fondo: #ffffff;
+    --nombre-grosor-borde: 0px;
+    --nombre-redondeo: 10px;
+
+    /* =================================
+       DIPLOMA 2 - BOTONES SI Y NO
+    ================================= */
+
+    --nombre-no-x: 28%;
+    --nombre-no-y: 61%;
+    --nombre-no-ancho: 19%;
+    --nombre-no-alto: 7%;
+
+    --nombre-si-x: 51%;
+    --nombre-si-y: 61%;
+    --nombre-si-ancho: 19%;
+    --nombre-si-alto: 7%;
+
+    /* =================================
+       DIPLOMA 3 - BOTONES SOBRE CUADROS
+    ================================= */
+
+    --foto-si-x: 8%;
+    --foto-si-y: 50%;
+    --foto-si-ancho: 34%;
+    --foto-si-alto: 23%;
+
+    --foto-no-x: 55%;
+    --foto-no-y: 50%;
+    --foto-no-ancho: 34%;
+    --foto-no-alto: 23%;
+
+    /* =================================
+       DIPLOMA 3B - SELFIE
+    ================================= */
+
+    --selfie-x: 24%;
+    --selfie-y: 32%;
+    --selfie-ancho: 48%;
+    --selfie-alto: 29%;
+
+    /* =================================
+       DIPLOMA 3B - BOTONES
+    ================================= */
+
+    --reintentar-x: 10%;
+    --reintentar-y: 81%;
+    --reintentar-ancho: 40%;
+    --reintentar-alto: 8%;
+
+    --continuar-foto-x: 52%;
+    --continuar-foto-y: 81%;
+    --continuar-foto-ancho: 40%;
+    --continuar-foto-alto: 8%;
+
+    /* =================================
+       DIPLOMA 4 - UBICACIÓN
+    ================================= */
+
+    --ubicacion-si-x: 18%;
+    --ubicacion-si-y: 24%;
+    --ubicacion-si-ancho: 23%;
+    --ubicacion-si-alto: 15%;
+
+    --ubicacion-no-x: 54%;
+    --ubicacion-no-y: 32%;
+    --ubicacion-no-ancho: 23%;
+    --ubicacion-no-alto: 15%;
+
+    /* =================================
+       DIPLOMA 5 - BOTÓN DEL DIPLOMA
+    ================================= */
+
+    --diploma-x: 10%;
+    --diploma-y: 55%;
+    --diploma-ancho: 80%;
+    --diploma-alto: 20%;
+
+
+    /* ==========================================
+       DIPLOMA FINAL - TAMAÑO DE LA HOJA
+       A4 VERTICAL
+    ========================================== */
+
+    --hoja-ancho: 297mm;
+    --hoja-alto: 210mm;
+
+
+    /* ==========================================
+       IMAGEN DE FONDO
+       diploma_final.jpg
+    ========================================== */
+
+    --fondo-ancho: 110%;
+    --fondo-alto: auto;
+
+
+    /* ==========================================
+       NOMBRE SOBRE EL DIPLOMA FINAL
+    ========================================== */
+
+    --final-nombre-x: 40%;
+    --final-nombre-y: 71.8%;
+
+    --final-nombre-ancho: 20%;
+    --final-nombre-alto: 4%;
+
+    --final-nombre-tamano: 15pt;
+    --final-nombre-tipografia: Arial, Helvetica, sans-serif;
+    --final-nombre-grosor: bold;
+    --final-nombre-color: rgb(235,65,145);
+    --final-nombre-fondo: transparent;
+    --final-nombre-alineacion: center;
+
+
+    /* ==========================================
+       FECHA Y CIUDAD SOBRE EL DIPLOMA FINAL
+    ========================================== */
+
+    --final-fecha-x: 23%;
+    --final-fecha-y: 79%;
+
+    --final-fecha-ancho: 54%;
+    --final-fecha-alto: 5%;
+
+    --final-fecha-tamano: 12pt;
+    --final-fecha-tipografia: Arial, Helvetica, sans-serif;
+    --final-fecha-grosor: bold;
+    --final-fecha-color: rgb(35,35,35);
+    --final-fecha-fondo: transparent;
+    --final-fecha-alineacion: center;
+
+
+    /* ==========================================
+       SELFIE VERTICAL
+    ========================================== */
+
+    --final-foto-vertical-x: 40.5%;
+    --final-foto-vertical-y: 52%;
+
+    --final-foto-vertical-ancho: 20%;
+    --final-foto-vertical-alto: 18%;
+
+
+    /* ==========================================
+       SELFIE HORIZONTAL
+    ========================================== */
+
+    --final-foto-horizontal-x: 38%;
+    --final-foto-horizontal-y: 52%;
+
+    --final-foto-horizontal-ancho: 24%;
+    --final-foto-horizontal-alto: 17%;
+
+
+    /* ==========================================
+       ESTILO DE LA SELFIE
+    ========================================== */
+
+    /* Redondeo de esquinas en la pantalla de revisión */
+    --selfie-radio-marco: 18px;
+
+    /* Redondeo de esquinas en el diploma impreso */
+    --final-foto-radio: 4mm;
+
+    --final-foto-borde: 0.3mm;
+    --final-foto-color-borde: #000000;
+    --final-foto-relleno: 1.7mm;
+    --final-foto-ajuste: cover;
+    --final-foto-posicion: center;
+
+
+    /* ==========================================
+       PERGAMINO: imagen_diploma.png
+    ========================================== */
+
+    --final-pergamino-x: 36.5%;
+    --final-pergamino-y: 55%;
+
+    --final-pergamino-ancho: 28%;
+    --final-pergamino-alto: auto;
+
+}
+
+
+/* =================================
+   ESTILOS GENERALES
+================================= */
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    padding: 0;
+    background: #ffffff;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+
+/* =================================
+   PANTALLAS
+================================= */
+
+.card,
+.pantalla {
+    position: relative;
+    width: 100%;
+    max-width: 480px;
+    margin: 0 auto;
+}
+
+.pantalla {
+    display: none;
+}
+
+.pantalla.activa {
+    display: block;
+}
+
+.cover,
+.imagen-pantalla {
+    display: block;
+    width: 100%;
+    height: auto;
+}
+
+
+/* =================================
+   CAMPO DE CLAVE
+================================= */
+
+.campo-clave {
+    position: absolute;
+    left: var(--posicion-horizontal-caja);
+    top: var(--posicion-vertical-caja);
+    transform: translateX(-50%);
+    width: var(--ancho-caja-texto);
+    height: var(--altura-caja-texto);
+
+    border: none;
+    outline: none;
+    background: #ffffff;
+
+    color: #ed351d;
+    font-size: clamp(17px, 5.5vw, 29px);
+    font-weight: bold;
+    text-align: center;
+    text-transform: uppercase;
+    padding: 0 5px;
+}
+
+.campo-clave::placeholder {
+    color: transparent;
+}
+
+
+/* =================================
+   ERROR
+================================= */
+
+.mensaje-error {
+    position: absolute;
+    left: var(--posicion-horizontal-mensaje-error);
+    transform: translateX(-50%);
+    top: var(--posicion-vertical-mensaje-error);
+
+    width: var(--ancho-mensaje-error);
+    height: var(--altura-mensaje-error);
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    background: var(--color-fondo-mensaje-error);
+    color: var(--color-texto-mensaje-error);
+
+    border-radius: var(--redondeo-mensaje-error);
+    font-size: var(--tamano-texto-mensaje-error);
+    font-weight: bold;
+    visibility: hidden;
+}
+
+.mensaje-error.visible {
+    visibility: visible;
+}
+
+
+/* =================================
+   BOTONES INICIALES
+================================= */
+
+.boton-borrar,
+.boton-verificar {
+    position: absolute;
+    top: var(--posicion-vertical-boton-borrar);
+
+    height: var(--altura-botones);
+    font-size: var(--tamano-texto-botones) !important;
+
+    border: none;
+    border-radius: 14px;
+    padding: 0;
+
+    background: #2f80ed;
+    color: #ffffff;
+    font-weight: bold;
+
+    cursor: pointer;
+    -webkit-tap-highlight-color: transparent;
+}
+
+.boton-borrar {
+    left: var(--posicion-horizontal-boton-borrar);
+    width: var(--ancho-boton-borrar);
+}
+
+.boton-verificar {
+    left: var(--posicion-horizontal-boton-verificar);
+    width: var(--ancho-boton-verificar);
+    top: var(--posicion-vertical-boton-verificar);
+}
+
+
+/* =================================
+   BOTÓN AYUDA
+================================= */
+
+.boton-ayuda {
+    position: absolute;
+
+    left: var(--ayuda-posicion-horizontal);
+    top: var(--ayuda-posicion-vertical);
+
+    transform: translateX(-50%);
+
+    width: var(--ayuda-ancho);
+    height: var(--ayuda-alto);
+
+    background: var(--ayuda-color-fondo);
+    color: var(--ayuda-color-texto);
+
+    font-size: var(--ayuda-tamano-texto);
+    font-weight: var(--ayuda-grosor-texto);
+
+    border: var(--ayuda-borde-grosor) solid var(--ayuda-color-borde);
+    border-radius: var(--ayuda-redondeo);
+
+    padding: 0;
+    cursor: pointer;
+
+    -webkit-tap-highlight-color: transparent;
+}
+
+.boton-ayuda.activo {
+    background: var(--ayuda-color-activo);
+}
+
+
+/* =================================
+   BOTÓN VOLVER
+================================= */
+
+.contenedor-volver {
+    text-align: center;
+    width: 100%;
+    margin-top: 2px;
+    margin-bottom: 12px;
+}
+
+.boton-volver {
+    margin-top: 90px;
+    margin-bottom: 12px;
+
+    position: relative;
+    background: #984d6a;
+    color: white;
+
+    width: 136px;
+    border-radius: 11px;
+
+    font-size: 16px;
+    padding: 13px;
+
+    cursor: pointer;
+    border: none;
+    -webkit-tap-highlight-color: transparent;
+}
+
+
+/* =================================
+   BOTONES INVISIBLES
+================================= */
+
+.zona-boton {
+    position: absolute;
+    z-index: 10;
+    border: none;
+    background: transparent;
+    cursor: pointer;
+    padding: 0;
+    -webkit-tap-highlight-color: transparent;
+}
+
+
+/* =================================
+   DIPLOMA 1
+================================= */
+
+#continuar1 {
+    left: 28%;
+    top: 91%;
+    width: 44%;
+    height: 6%;
+}
+
+
+/* =================================
+   DIPLOMA 2 - NOMBRE
+================================= */
+
+#nombreIngresado {
+    position: absolute;
+
+    left: var(--nombre-posicion-horizontal);
+    top: var(--nombre-posicion-vertical);
+
+    transform: translate(-50%, -50%);
+
+    width: var(--nombre-ancho);
+    height: var(--nombre-alto);
+
+    border: var(--nombre-grosor-borde) solid var(--nombre-color-texto);
+    border-radius: var(--nombre-redondeo);
+
+    background: var(--nombre-color-fondo);
+    color: var(--nombre-color-texto);
+
+    font-size: var(--nombre-tamano-texto);
+    font-weight: bold;
+    text-align: center;
+    text-transform: uppercase;
+
+    padding: 0 5px;
+    outline: none;
+}
+
+#nombreIngresado::placeholder {
+    color: var(--nombre-color-texto);
+    opacity: 1;
+}
+
+#nombreNo {
+    left: var(--nombre-no-x);
+    top: var(--nombre-no-y);
+    width: var(--nombre-no-ancho);
+    height: var(--nombre-no-alto);
+}
+
+#nombreSi {
+    left: var(--nombre-si-x);
+    top: var(--nombre-si-y);
+    width: var(--nombre-si-ancho);
+    height: var(--nombre-si-alto);
+}
+
+
+/* =================================
+   DIPLOMA 3 - FOTO
+================================= */
+
+#fotoSi {
+    left: var(--foto-si-x);
+    top: var(--foto-si-y);
+    width: var(--foto-si-ancho);
+    height: var(--foto-si-alto);
+}
+
+#fotoNo {
+    left: var(--foto-no-x);
+    top: var(--foto-no-y);
+    width: var(--foto-no-ancho);
+    height: var(--foto-no-alto);
+}
+
+
+/* =================================
+   DIPLOMA 3B - FOTO Y MARCO
+================================= */
+
+#pantalla3b {
+    position: relative;
+}
+
+#pantalla3b .foto-preview {
+    position: absolute;
+
+    left: var(--selfie-x);
+    top: var(--selfie-y);
+
+    width: var(--selfie-ancho);
+    height: var(--selfie-alto);
+
+    object-fit: cover;
+    object-position: center;
+
+    /* Esquinas redondeadas configurables */
+    border-radius: var(--selfie-radio-marco);
+
+    pointer-events: none;
+
+    z-index: 1;
+}
+
+#pantalla3b .imagen-pantalla {
+    position: relative;
+    z-index: 2;
+}
+
+#pantalla3b .zona-boton {
+    z-index: 3;
+}
+
+
+/* =================================
+   DIPLOMA 3B - BOTONES
+================================= */
+
+#reintentarFoto {
+    left: var(--reintentar-x);
+    top: var(--reintentar-y);
+    width: var(--reintentar-ancho);
+    height: var(--reintentar-alto);
+}
+
+#continuarFoto {
+    left: var(--continuar-foto-x);
+    top: var(--continuar-foto-y);
+    width: var(--continuar-foto-ancho);
+    height: var(--continuar-foto-alto);
+}
+
+
+/* =================================
+   DIPLOMA 4 - UBICACIÓN
+================================= */
+
+#ubicacionSi {
+    left: var(--ubicacion-si-x);
+    top: var(--ubicacion-si-y);
+    width: var(--ubicacion-si-ancho);
+    height: var(--ubicacion-si-alto);
+}
+
+#ubicacionNo {
+    left: var(--ubicacion-no-x);
+    top: var(--ubicacion-no-y);
+    width: var(--ubicacion-no-ancho);
+    height: var(--ubicacion-no-alto);
+}
+
+
+/* =================================
+   DIPLOMA 5 - ZONA DEL DIPLOMA
+================================= */
+
+#abrirDiploma {
+    position: absolute;
+
+    left: var(--diploma-x);
+    top: var(--diploma-y);
+
+    width: var(--diploma-ancho);
+    height: var(--diploma-alto);
+
+    border: none;
+    background: transparent;
+    cursor: pointer;
+    padding: 0;
+    outline: none;
+    -webkit-tap-highlight-color: transparent;
+    appearance: none;
+    -webkit-appearance: none;
+}
+
+#abrirDiploma:focus,
+#abrirDiploma:focus-visible,
+#abrirDiploma:active {
+    outline: none !important;
+    box-shadow: none !important;
+}
+
+
+/* =================================
+   VENTANA DE CÁMARA
+================================= */
+
+#ventanaCamara {
+    display: none;
+    position: fixed;
+    z-index: 1000;
+    inset: 0;
+
+    background: rgba(0,0,0,.94);
+
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+
+    padding: 15px;
+}
+
+#videoCamara {
+    width: 100%;
+    max-width: 420px;
+    max-height: 65vh;
+
+    object-fit: cover;
+    border-radius: 18px;
+
+    transform: scaleX(-1);
+}
+
+.controles-camara {
+    display: flex;
+    gap: 12px;
+    margin-top: 20px;
+}
+
+.boton-camara {
+    background: #2f80ed;
+    color: white;
+
+    border: none;
+    border-radius: 12px;
+
+    padding: 15px 22px;
+
+    font-weight: bold;
+    font-size: 15px;
+}
+
+#mensajeCamara {
+    color: white;
+    text-align: center;
+    margin: 12px;
+}
+
+
+/* =================================
+   MENSAJE DE UBICACIÓN
+================================= */
+
+#estadoUbicacion {
+    display: none;
+    position: absolute;
+
+    left: 10%;
+    top: 85.5%;
+
+    width: 80%;
+
+    padding: 10px;
+
+    background: rgba(255,255,255,.95);
+    color: #984d6a;
+
+    border-radius: 10px;
+
+    text-align: center;
+    font-size: 14px;
+    font-weight: bold;
+}
+
+
+/* ==========================================
+   DIPLOMA FINAL
+   COMPOSICIÓN HORIZONTAL
+========================================== */
+
+#hojaDiploma {
+    display: none;
+    position: relative;
+    width: 210mm;
+    height: 297mm;
+    overflow: hidden;
+    background: white;
+    margin: 0 auto;
+    padding: 0;
+    font-family: Arial, Helvetica, sans-serif;
+    page-break-inside: avoid;
+    break-inside: avoid;
+}
+
+#diplomaContenido {
+    position: absolute;
+    left: 50%;
+    top: 50%;
+    width: 210mm;
+    height: 148.5mm;
+    transform: translate(-50%, -50%);
+    overflow: hidden;
+}
+
+
+/* =================================
+   FONDO DEL DIPLOMA
+================================= */
+
+#diplomaFondo {
+    position: absolute;
+
+    left: 0;
+    top: 0;
+
+    width: 100%;
+    height: 100%;
+
+    object-fit: contain;
+    object-position: center;
+
+    z-index: 1;
+}
+
+
+/* =================================
+   NOMBRE FINAL
+================================= */
+
+#diplomaNombre {
+    position: absolute;
+
+    z-index: 2;
+
+    left: var(--final-nombre-x);
+    top: var(--final-nombre-y);
+
+    width: var(--final-nombre-ancho);
+    height: var(--final-nombre-alto);
+
+    display: flex;
+    align-items: center;
+    justify-content: var(--final-nombre-alineacion);
+
+    background: var(--final-nombre-fondo);
+    color: var(--final-nombre-color);
+
+    font-family: var(--final-nombre-tipografia);
+    font-size: var(--final-nombre-tamano);
+    font-weight: var(--final-nombre-grosor);
+
+    text-transform: uppercase;
+
+    overflow: hidden;
+    white-space: nowrap;
+}
+
+
+/* =================================
+   SELFIE FINAL
+================================= */
+
+#diplomaFoto {
+    display: none;
+    position: absolute;
+    z-index: 3;
+
+    object-fit: var(--final-foto-ajuste);
+    object-position: var(--final-foto-posicion);
+
+    background: #B67549;
+
+    border: var(--final-foto-borde) solid var(--final-foto-color-borde);
+    padding: var(--final-foto-relleno);
+
+    border-radius: var(--final-foto-radio);
+
+    box-sizing: border-box;
+}
+
+/* FOTO VERTICAL */
+
+#diplomaFoto.foto-vertical {
+    left: var(--final-foto-vertical-x);
+    top: var(--final-foto-vertical-y);
+
+    width: var(--final-foto-vertical-ancho);
+    height: var(--final-foto-vertical-alto);
+}
+
+
+/* FOTO HORIZONTAL */
+
+#diplomaFoto.foto-horizontal {
+    left: var(--final-foto-horizontal-x);
+    top: var(--final-foto-horizontal-y);
+
+    width: var(--final-foto-horizontal-ancho);
+    height: var(--final-foto-horizontal-alto);
+}
+
+
+/* =================================
+   PERGAMINO FINAL
+================================= */
+
+#diplomaPergamino {
+    display: none;
+
+    position: absolute;
+
+    z-index: 3;
+
+    left: var(--final-pergamino-x);
+    top: var(--final-pergamino-y);
+
+    width: var(--final-pergamino-ancho);
+    height: var(--final-pergamino-alto);
+}
+
+
+/* =================================
+   FECHA Y CIUDAD FINAL
+================================= */
+
+#diplomaFecha {
+    position: absolute;
+
+    z-index: 4;
+
+    left: var(--final-fecha-x);
+    top: var(--final-fecha-y);
+
+    width: var(--final-fecha-ancho);
+    height: var(--final-fecha-alto);
+
+    display: flex;
+    align-items: center;
+    justify-content: var(--final-fecha-alineacion);
+
+    background: var(--final-fecha-fondo);
+    color: var(--final-fecha-color);
+
+    font-family: var(--final-fecha-tipografia);
+    font-size: var(--final-fecha-tamano);
+    font-weight: var(--final-fecha-grosor);
+
+    text-align: center;
+
+    overflow: hidden;
+    white-space: nowrap;
+}
+
+
+/* =================================
+   IMPRESIÓN A4 VERTICAL
+   UNA SOLA PÁGINA
+================================= */
+
+@page {
+    size: A4 portrait;
+    margin: 0;
+}
+
+@media print {
+
+    html,
+    body {
+        width: 210mm !important;
+        height: 297mm !important;
+        min-width: 210mm !important;
+        min-height: 297mm !important;
+        max-width: 210mm !important;
+        max-height: 297mm !important;
+        margin: 0 !important;
+        padding: 0 !important;
+        overflow: hidden !important;
+        background: white !important;
+    }
+
+    body > *:not(#hojaDiploma) {
+        display: none !important;
+    }
+
+    #hojaDiploma {
+        display: block !important;
+        position: absolute !important;
+        left: 0 !important;
+        top: 0 !important;
+        width: 210mm !important;
+        height: 297mm !important;
+        margin: 0 !important;
+        padding: 0 !important;
+        overflow: hidden !important;
+        page-break-before: avoid !important;
+        page-break-after: avoid !important;
+        page-break-inside: avoid !important;
+        break-before: avoid !important;
+        break-after: avoid !important;
+        break-inside: avoid !important;
+        print-color-adjust: exact !important;
+        -webkit-print-color-adjust: exact !important;
+    }
+
+    #hojaDiploma * {
+        print-color-adjust: exact !important;
+        -webkit-print-color-adjust: exact !important;
+    }
+}
+
+
+/* =================================
+   BOTONES GENERALES
+================================= */
+
+button:focus,
+button:focus-visible {
+    outline: none;
+}
+
+</style>
+</head>
+
+<body>
+
+<!-- ==================================
+     PANTALLA INICIAL
+================================== -->
+
+<div id="pantallaInicial" class="pantalla activa">
+
+    <div class="card">
+
+        <img class="cover"
+             src="portada.jpg"
+             alt="Código final READMIND">
+
+        <input
+            type="text"
+            id="clave"
+            class="campo-clave"
+            maxlength="15"
+            autocomplete="off"
+            autocapitalize="characters"
+            spellcheck="false"
+            placeholder=""
+            aria-label="Ingresar código de 15 letras">
+
+        <div id="mensajeError" class="mensaje-error">
+            CÓDIGO INCORRECTO
+        </div>
+
+        <button id="botonBorrar"
+                type="button"
+                class="boton-borrar">
+            BORRAR
+        </button>
+
+        <button id="botonVerificar"
+                type="button"
+                class="boton-verificar">
+            VERIFICAR
+        </button>
+
+        <button id="botonAyuda"
+                type="button"
+                class="boton-ayuda">
+            AYUDA
+        </button>
+
+    </div>
+
+    <div class="contenedor-volver">
+        <button class="boton-volver"
+                id="volver"
+                type="button">
+            VOLVER
+        </button>
+    </div>
+
+</div>
+
+
+<!-- ==================================
+     DIPLOMA 1
+================================== -->
+
+<div id="pantalla1" class="pantalla">
+
+    <img src="diploma1.jpg" class="imagen-pantalla">
+
+    <button id="continuar1"
+            class="zona-boton"
+            aria-label="Continuar">
+    </button>
+
+</div>
+
+
+<!-- ==================================
+     DIPLOMA 2 - NOMBRE
+================================== -->
+
+<div id="pantalla2" class="pantalla">
+
+    <img src="diploma2.jpg" class="imagen-pantalla">
+
+    <input
+        type="text"
+        id="nombreIngresado"
+        maxlength="10"
+        placeholder="¿TU NOMBRE?"
+        autocomplete="off"
+        autocapitalize="characters"
+        spellcheck="false"
+        oninput="this.value = this.value.replace(/[^a-zA-ZáéíóúÁÉÍÓÚüÜñÑ]/g, '').slice(0, 10).toLocaleUpperCase('es-AR')">
+
+    <button id="nombreNo"
+            class="zona-boton"
+            aria-label="No">
+    </button>
+
+    <button id="nombreSi"
+            class="zona-boton"
+            aria-label="Sí">
+    </button>
+
+</div>
+
+
+<!-- ==================================
+     DIPLOMA 3 - FOTO
+================================== -->
+
+<div id="pantalla3" class="pantalla">
+
+    <img src="diploma3.jpg" class="imagen-pantalla">
+
+    <button id="fotoSi"
+            class="zona-boton"
+            aria-label="Quiero sacarme una foto">
+    </button>
+
+    <button id="fotoNo"
+            class="zona-boton"
+            aria-label="No quiero foto">
+    </button>
+
+</div>
+
+
+<!-- ==================================
+     DIPLOMA 3B - REVISAR FOTO
+================================== -->
+
+<div id="pantalla3b" class="pantalla">
+
+    <img id="fotoPreview"
+         class="foto-preview"
+         alt="Tu fotografía">
+
+    <img src="diploma3b.png"
+         class="imagen-pantalla">
+
+    <button id="reintentarFoto"
+            class="zona-boton"
+            aria-label="Reintentar foto">
+    </button>
+
+    <button id="continuarFoto"
+            class="zona-boton"
+            aria-label="Aceptar foto">
+    </button>
+
+</div>
+
+
+<!-- ==================================
+     DIPLOMA 4 - UBICACIÓN
+================================== -->
+
+<div id="pantalla4" class="pantalla">
+
+    <img src="diploma4.jpg" class="imagen-pantalla">
+
+    <button id="ubicacionSi"
+            class="zona-boton"
+            aria-label="Agregar ubicación">
+    </button>
+
+    <button id="ubicacionNo"
+            class="zona-boton"
+            aria-label="No agregar ubicación">
+    </button>
+
+    <div id="estadoUbicacion">
+        ESPERANDO AUTORIZACIÓN DE UBICACIÓN...
+    </div>
+
+</div>
+
+
+<!-- ==================================
+     DIPLOMA 5
+================================== -->
+
+<div id="pantalla5" class="pantalla">
+
+    <img src="diploma5.jpg" class="imagen-pantalla">
+
+    <button id="abrirDiploma"
+            aria-label="Obtener diploma">
+    </button>
+
+</div>
+
+
+<!-- ==================================
+     DIPLOMA FINAL PARA IMPRESIÓN
+================================== -->
+
+<div id="hojaDiploma">
+
+    <div id="diplomaContenido">
+
+        <img id="diplomaFondo"
+             src="diploma_final.jpg"
+             alt="Diploma">
+
+        <div id="diplomaNombre"></div>
+
+        <img id="diplomaFoto"
+             alt="Fotografía del explorador">
+
+        <img id="diplomaPergamino"
+             src="imagen_diploma.png"
+             alt="Pergamino">
+
+        <div id="diplomaFecha"></div>
+
+    </div>
+
+</div>
+
+
+<!-- ==================================
+     CÁMARA
+================================== -->
+
+<div id="ventanaCamara">
+
+    <div id="mensajeCamara">
+        ¡SONREÍ, EXPLORADOR!
+    </div>
+
+    <video id="videoCamara"
+           autoplay
+           playsinline>
+    </video>
+
+    <div class="controles-camara">
+
+        <button id="tomarFoto" class="boton-camara">
+            SACAR FOTO
+        </button>
+
+        <button id="cancelarCamara" class="boton-camara">
+            CANCELAR
+        </button>
+
+    </div>
+
+</div>
+
+
+<!-- ==================================
+     AUDIOS
+================================== -->
+
+<audio id="sonidoError"
+       src="error.mp3"
+       preload="auto"></audio>
+
+<audio id="sonidoBorrar"
+       src="borrar.mp3"
+       preload="auto"></audio>
+
+<audio id="audioActual"
+       preload="auto"></audio>
+
+
+<script>
+
+// ======================================
+// CONFIGURACIÓN
+// ======================================
+
+const CLAVE_CORRECTA = "GRANDILOCUENCIA";
+
+// Vibraciones configurables (milisegundos).
+// Cada número es duración; los valores alternados son pausas.
+const VIBRACION_CLAVE_CORRECTA = [200];
+const VIBRACION_DIPLOMA_ENTREGADO = [200, 60, 200];
+
+function vibrarDispositivo(patron) {
+    try {
+        if (typeof navigator !== "undefined" && typeof navigator.vibrate === "function") {
+            navigator.vibrate(patron);
+        }
+    } catch (error) {
+        console.log("La vibración no está disponible en este dispositivo.", error);
+    }
+}
+
+const AUDIOS = {
+
+    felicitaciones: "felicitaciones.mp3",
+
+    continuar: "preparar_diploma.mp3",
+
+    ayuda: "ayuda.mp3",
+
+    preguntarFoto: "preguntar_foto.mp3",
+
+    abrirCamara: "abrir_camara.mp3",
+
+    revisarFoto: "revisar_foto.mp3",
+
+    preguntarUbicacion: "preguntar_ubicacion.mp3",
+
+    aceptarUbicacion: "aceptar_ubicacion.mp3",
+
+    generar: "generar_diploma.mp3"
+
+};
+
+
+// ======================================
+// DATOS DEL EXPLORADOR
+// ======================================
+
+let nombreExplorador = "";
+let fotografiaExplorador = null;
+let ubicacionExplorador = "";
+let fechaDiploma = "";
+
+let camaraStream = null;
+let promesaGeneracionDiploma = null;
+let errorGeneracionDiploma = "";
+
+let buscandoUbicacion = false;
+let esperandoFinImpresion = false;
+
+
+// ======================================
+// ELEMENTOS
+// ======================================
+
+const campoClave = document.getElementById("clave");
+
+const mensajeError = document.getElementById("mensajeError");
+
+const sonidoError = document.getElementById("sonidoError");
+const sonidoBorrar = document.getElementById("sonidoBorrar");
+
+const audioActual = document.getElementById("audioActual");
+
+const videoCamara = document.getElementById("videoCamara");
+const ventanaCamara = document.getElementById("ventanaCamara");
+
+
+// ======================================
+// NORMALIZAR CLAVE
+// ======================================
+
+function normalizarClave(texto) {
+
+    return texto
+        .normalize("NFC")
+        .trim()
+        .toLocaleUpperCase("es-AR");
+
+}
+
+
+// ======================================
+// SONIDOS
+// ======================================
+
+function reproducirSonido(audio) {
+
+    audio.pause();
+    audio.currentTime = 0;
+
+    audio.play().catch(() => {});
+
+}
+
+function reproducirAudio(nombre, alTerminar = null) {
+
+    audioActual.pause();
+    audioActual.currentTime = 0;
+
+    audioActual.onended = null;
+    audioActual.onerror = null;
+
+    const archivo = AUDIOS[nombre];
+
+    if (!archivo) {
+
+        console.error("Audio no configurado:", nombre);
+
+        if (alTerminar) {
+            alTerminar();
+        }
+
+        return;
+
+    }
+
+    let yaFinalizo = false;
+
+    function terminar() {
+
+        if (yaFinalizo) return;
+
+        yaFinalizo = true;
+
+        audioActual.onended = null;
+        audioActual.onerror = null;
+
+        if (alTerminar) {
+            alTerminar();
+        }
+
+    }
+
+    audioActual.src = archivo;
+
+    if (alTerminar) {
+
+        audioActual.onended = terminar;
+        audioActual.onerror = terminar;
+
+    }
+
+    audioActual.load();
+
+    const reproduccion = audioActual.play();
+
+    if (reproduccion !== undefined) {
+
+        reproduccion.catch(error => {
+
+            console.log("No se pudo reproducir:", archivo, error);
+
+            terminar();
+
+        });
+
+    }
+
+}
+
+
+// ======================================
+// CAMBIAR PANTALLAS
+// ======================================
+
+function mostrarPantalla(id, audio = null) {
+
+    document.querySelectorAll(".pantalla").forEach(p => {
+
+        p.classList.remove("activa");
+
+    });
+
+    document.getElementById(id).classList.add("activa");
+
+    // Una vibración al llegar a la pantalla final de entrega del diploma.
+    if (id === "pantalla5") {
+        vibrarDispositivo(VIBRACION_DIPLOMA_ENTREGADO);
+    }
+
+    audioActual.pause();
+    audioActual.currentTime = 0;
+    audioActual.onended = null;
+    audioActual.onerror = null;
+
+    window.scrollTo(0, 0);
+
+    if (audio) {
+
+        reproducirAudio(audio);
+
+    }
+
+}
+
+
+// ======================================
+// REINICIAR DATOS DEL DIPLOMA
+// ======================================
+
+function reiniciarDatosDiploma() {
+
+    nombreExplorador = "";
+    fotografiaExplorador = null;
+    ubicacionExplorador = "";
+
+    fechaDiploma = "";
+
+    buscandoUbicacion = false;
+
+    promesaGeneracionDiploma = null;
+    errorGeneracionDiploma = "";
+
+    document.getElementById("nombreIngresado").value = "";
+
+    document.getElementById("nombreIngresado").placeholder = "¿TU NOMBRE?";
+
+    document.getElementById("fotoPreview").src = "";
+
+    document.getElementById("estadoUbicacion").style.display = "none";
+
+    document.getElementById("diplomaFoto").removeAttribute("src");
+
+    document.getElementById("diplomaFoto").className = "";
+
+}
+
+
+// ======================================
+// INGRESO DE CLAVE
+// ======================================
+
+campoClave.addEventListener("input", () => {
+
+    campoClave.value = campoClave.value
+        .replace(/[^a-zA-ZáéíóúÁÉÍÓÚüÜñÑ]/g, "")
+        .toLocaleUpperCase("es-AR")
+        .slice(0, 15);
+
+    mensajeError.classList.remove("visible");
+
+});
+
+
+// ======================================
+// BOTÓN BORRAR
+// ======================================
+
+document.getElementById("botonBorrar").addEventListener("click", () => {
+
+    reproducirSonido(sonidoBorrar);
+
+    campoClave.value = "";
+
+    mensajeError.classList.remove("visible");
+
+    campoClave.focus();
+
+});
+
+
+// ======================================
+// BOTÓN AYUDA
+// ======================================
+
+const botonAyuda = document.getElementById("botonAyuda");
+
+botonAyuda.addEventListener("click", () => {
+
+    if (!audioActual.paused && audioActual.src.includes("ayuda.mp3")) {
+
+        audioActual.pause();
+
+        botonAyuda.classList.remove("activo");
+
+        return;
+    }
+
+    if (audioActual.paused && audioActual.src.includes("ayuda.mp3") && audioActual.currentTime > 0) {
+
+        botonAyuda.classList.add("activo");
+
+        audioActual.play().catch(error => {
+            console.log("No se pudo continuar el audio:", error);
+            botonAyuda.classList.remove("activo");
+        });
+
+        return;
+    }
+
+    botonAyuda.classList.add("activo");
+
+    reproducirAudio("ayuda", () => {
+        botonAyuda.classList.remove("activo");
+    });
+
+});
+
+
+// ======================================
+// ERROR
+// ======================================
+
+function mostrarError() {
+
+    mensajeError.textContent = "CÓDIGO INCORRECTO";
+
+    mensajeError.classList.add("visible");
+
+    reproducirSonido(sonidoError);
+
+}
+
+
+// ======================================
+// VERIFICAR CLAVE
+// ======================================
+
+document.getElementById("botonVerificar").addEventListener("click", () => {
+
+    const ingresada = normalizarClave(campoClave.value);
+
+    const correcta = normalizarClave(CLAVE_CORRECTA);
+
+    if (Array.from(ingresada).length !== 15) {
+
+        mostrarError();
+        return;
+
+    }
+
+    if (ingresada !== correcta) {
+
+        mostrarError();
+        return;
+
+    }
+
+    mensajeError.classList.remove("visible");
+
+    // Confirmación háptica al ingresar correctamente la clave de 15 letras.
+    vibrarDispositivo(VIBRACION_CLAVE_CORRECTA);
+
+    reiniciarDatosDiploma();
+
+    fechaDiploma = new Date().toLocaleDateString("es-AR");
+
+    mostrarPantalla("pantalla1", "felicitaciones");
+
+});
+
+
+// ======================================
+// DIPLOMA 1
+// CONTINUAR A DIPLOMA 2
+// ======================================
+
+document.getElementById("continuar1").addEventListener("click", () => {
+
+    mostrarPantalla("pantalla2");
+
+    reproducirAudio("continuar");
+
+});
+
+
+// ======================================
+// DIPLOMA 2
+// NOMBRE
+// ======================================
+
+const nombreIngresado = document.getElementById("nombreIngresado");
+
+
+// ======================================
+// FILTRO DE PALABRAS PROHIBIDAS
+// ======================================
+
+const palabrasProhibidas = [
+
+    "teta", "tetuda", "tetudo", "tetona",
+    "pija", "pijudo",
+    "puta", "puto", "putas", "putos",
+    "mierda", "mierdas",
+    "cagada", "cagado",
+    "pendejo", "pendeja", "pendejos",
+    "pelotudo", "pelotuda", "pelotudos",
+    "boludo", "boluda", "boludos",
+    "forro", "forra", "forros",
+    "concha", "conchuda",
+    "verga", "vergazo",
+    "culo", "culero",
+    "chingada", "chingado", "chinga",
+    "cabron", "cabrona",
+    "malparido", "malparida",
+    "hdp", "lpqtp", "basura",
+
+    "fuck", "fucking", "fucker",
+    "shit", "bullshit",
+    "bitch", "bitches",
+    "asshole", "ass",
+    "bastard", "bastards",
+    "motherfucker",
+    "dick", "dickhead",
+    "cock", "cocks",
+    "pussy", "pussies",
+    "cunt", "cunts",
+    "whore", "slut",
+    "nigger", "nigga", "trash", "garbesh", "wtf", "Mfkr"
+
+];
+
+function normalizarTexto(texto) {
+
+    return texto
+        .normalize("NFD")
+        .replace(/[\u0300-\u036f]/g, "")
+        .toLowerCase();
+
+}
+
+function contienePalabraProhibida(texto) {
+
+    const normalizado = normalizarTexto(texto);
+
+    return palabrasProhibidas.some(palabra => {
+
+        const palabraNormalizada = normalizarTexto(palabra);
+
+        const expresion = new RegExp(
+            "(^|[^a-z])" + palabraNormalizada + "([^a-z]|$)",
+            "i"
+        );
+
+        return expresion.test(normalizado);
+
+    });
+
+}
+
+nombreIngresado.addEventListener("input", function() {
+
+    if (contienePalabraProhibida(this.value)) {
+
+        this.value = "";
+
+        alert("Esa palabra no está permitida. ¡Elegí otro nombre!");
+
+    }
+
+});
+
+document.getElementById("nombreSi").addEventListener("click", () => {
+
+    nombreExplorador = nombreIngresado.value.trim();
+
+    if (!nombreExplorador) {
+
+        nombreIngresado.value = "";
+        nombreIngresado.placeholder = "¿TU NOMBRE?";
+        nombreIngresado.focus();
+
+        return;
+
+    }
+
+    if (contienePalabraProhibida(nombreExplorador)) {
+
+        nombreIngresado.value = "";
+        nombreIngresado.focus();
+
+        alert("Ese nombre no está permitido. ¡Probá con otro!");
+
+        return;
+
+    }
+
+    avanzarAFoto();
+
+});
+
+document.getElementById("nombreNo").addEventListener("click", () => {
+
+    nombreExplorador = "";
+
+    nombreIngresado.value = "";
+
+    avanzarAFoto();
+
+});
+
+
+// ======================================
+// PASAR A DIPLOMA 3
+// ======================================
+
+function avanzarAFoto() {
+
+    mostrarPantalla("pantalla3", "preguntarFoto");
+
+}
+
+
+// ======================================
+// DIPLOMA 3
+// FOTO
+// ======================================
+
+document.getElementById("fotoSi").addEventListener("click", async () => {
+
+    reproducirAudio("abrirCamara");
+
+    await abrirCamara();
+
+});
+
+document.getElementById("fotoNo").addEventListener("click", () => {
+
+    fotografiaExplorador = null;
+
+    mostrarPantalla("pantalla4", "preguntarUbicacion");
+
+});
+
+
+// ======================================
+// ABRIR CÁMARA FRONTAL
+// ======================================
+
+async function abrirCamara() {
+
+    try {
+
+        if (
+            !navigator.mediaDevices ||
+            !navigator.mediaDevices.getUserMedia
+        ) {
+
+            alert(
+                "La cámara requiere HTTPS y permisos del navegador."
+            );
+
+            return;
+
+        }
+
+        cerrarCamara();
+
+        camaraStream = await navigator.mediaDevices.getUserMedia({
+
+            video: {
+                facingMode: "user"
+            },
+
+            audio: false
+
+        });
+
+        videoCamara.srcObject = camaraStream;
+
+        ventanaCamara.style.display = "flex";
+
+        await videoCamara.play();
+
+    } catch (error) {
+
+        console.error(error);
+
+        alert(
+            "No se pudo acceder a la cámara. Revisá los permisos del celular."
+        );
+
+    }
+
+}
+
+
+// ======================================
+// CERRAR CÁMARA
+// ======================================
+
+function cerrarCamara() {
+
+    if (camaraStream) {
+
+        camaraStream.getTracks().forEach(track => {
+
+            track.stop();
+
+        });
+
+        camaraStream = null;
+
+    }
+
+    videoCamara.srcObject = null;
+
+    ventanaCamara.style.display = "none";
+
+}
+
+
+// ======================================
+// TOMAR FOTO
+// ======================================
+
+document.getElementById("tomarFoto").addEventListener("click", () => {
+
+    if (!videoCamara.videoWidth || !videoCamara.videoHeight) {
+        alert("Esperá un momento a que se active la cámara.");
+        return;
+    }
+
+    const anchoOriginal = videoCamara.videoWidth;
+    const altoOriginal = videoCamara.videoHeight;
+
+    const limite = 1280;
+
+    const escala = Math.min(
+        1,
+        limite / Math.max(anchoOriginal, altoOriginal)
+    );
+
+    const canvas = document.createElement("canvas");
+
+    canvas.width = Math.round(anchoOriginal * escala);
+    canvas.height = Math.round(altoOriginal * escala);
+
+    const ctx = canvas.getContext("2d");
+
+    ctx.translate(canvas.width, 0);
+    ctx.scale(-1, 1);
+
+    ctx.drawImage(
+        videoCamara,
+        0,
+        0,
+        canvas.width,
+        canvas.height
+    );
+
+    fotografiaExplorador = canvas.toDataURL(
+        "image/jpeg",
+        0.78
+    );
+
+    cerrarCamara();
+
+    const fotoPreview = document.getElementById("fotoPreview");
+
+    fotoPreview.src = fotografiaExplorador;
+
+    mostrarPantalla("pantalla3b", "revisarFoto");
+
+});
+
+
+// ======================================
+// CANCELAR CÁMARA
+// ======================================
+
+document.getElementById("cancelarCamara").addEventListener("click", () => {
+
+    cerrarCamara();
+
+    mostrarPantalla("pantalla3", "preguntarFoto");
+
+});
+
+
+// ======================================
+// DIPLOMA 3B
+// REINTENTAR FOTO
+// ======================================
+
+document.getElementById("reintentarFoto").addEventListener("click", async () => {
+
+    fotografiaExplorador = null;
+
+    reproducirAudio("abrirCamara");
+
+    await abrirCamara();
+
+});
+
+
+// ======================================
+// DIPLOMA 3B
+// ACEPTAR FOTO
+// ======================================
+
+document.getElementById("continuarFoto").addEventListener("click", () => {
+
+    if (!fotografiaExplorador) {
+
+        alert("Primero tenés que sacarte una foto.");
+
+        return;
+
+    }
+
+    mostrarPantalla("pantalla4", "preguntarUbicacion");
+
+});
+
+
+// ======================================
+// DIPLOMA 4
+// UBICACIÓN - NO
+// ======================================
+
+document.getElementById("ubicacionNo").addEventListener("click", () => {
+
+    if (buscandoUbicacion) {
+        return;
+    }
+
+    ubicacionExplorador = "";
+
+    if (!fechaDiploma) {
+        fechaDiploma = new Date().toLocaleDateString("es-AR");
+    }
+
+    mostrarPantalla("pantalla5", "generar");
+
+    promesaGeneracionDiploma = generarDiplomaImagen();
+
+});
+
+
+// ======================================
+// DIPLOMA 4
+// UBICACIÓN - SÍ
+// ======================================
+
+document.getElementById("ubicacionSi").addEventListener("click", () => {
+
+    if (buscandoUbicacion) {
+        return;
+    }
+
+    reproducirAudio("aceptarUbicacion");
+
+    obtenerUbicacion();
+
+});
+
+
+// ======================================
+// OBTENER UBICACIÓN
+// ======================================
+
+function obtenerUbicacion() {
+
+    if (!navigator.geolocation) {
+
+        alert(
+            "Este navegador no permite obtener la ubicación. Podés elegir NO para continuar."
+        );
+
+        return;
+
+    }
+
+    buscandoUbicacion = true;
+
+    const estado = document.getElementById("estadoUbicacion");
+
+    estado.textContent = "BUSCANDO UBICACIÓN...";
+
+    estado.style.display = "block";
+
+    navigator.geolocation.getCurrentPosition(
+
+        async (position) => {
+
+            const lat = position.coords.latitude;
+            const lon = position.coords.longitude;
+
+            let ciudad = "";
+            let pais = "";
+
+            try {
+
+                const respuesta = await fetch(
+                    "https://nominatim.openstreetmap.org/reverse?format=jsonv2&lat=" +
+                    lat +
+                    "&lon=" +
+                    lon
+                );
+
+                if (!respuesta.ok) {
+                    throw new Error("No se pudo consultar la ubicación.");
+                }
+
+                const datos = await respuesta.json();
+
+                const direccion = datos.address || {};
+
+                ciudad =
+                    direccion.city ||
+                    direccion.town ||
+                    direccion.village ||
+                    direccion.municipality ||
+                    direccion.suburb ||
+                    "";
+
+                pais = direccion.country || "";
+
+            } catch (error) {
+
+                console.error(error);
+
+            }
+
+            ubicacionExplorador = [ciudad, pais]
+                .filter(Boolean)
+                .join(", ");
+
+            if (!ubicacionExplorador) {
+
+                ubicacionExplorador =
+                    lat.toFixed(3) + ", " + lon.toFixed(3);
+
+            }
+
+            buscandoUbicacion = false;
+
+            estado.style.display = "none";
+
+            finalizarPersonalizacion();
+
+        },
+
+        (error) => {
+
+            console.log("Ubicación no obtenida:", error);
+
+            buscandoUbicacion = false;
+
+            estado.style.display = "none";
+
+            if (error.code === 1) {
+
+                alert(
+                    "No autorizaste la ubicación. No hay problema. Podés volver a intentarlo o elegir NO para continuar."
+                );
+
+            } else if (error.code === 2) {
+
+                alert(
+                    "No se pudo determinar tu ubicación. Podés volver a intentarlo o elegir NO."
+                );
+
+            } else if (error.code === 3) {
+
+                alert(
+                    "La búsqueda de ubicación tardó demasiado. Podés volver a intentarlo o elegir NO."
+                );
+
+            } else {
+
+                alert(
+                    "No se pudo obtener la ubicación. Podés volver a intentarlo o elegir NO."
+                );
+
+            }
+
+        },
+
+        {
+            enableHighAccuracy: false,
+            timeout: 15000,
+            maximumAge: 300000
+        }
+
+    );
+
+}
+
+
+// ======================================
+// FINALIZAR PERSONALIZACIÓN
+// ======================================
+
+async function finalizarPersonalizacion() {
+
+    if (buscandoUbicacion) {
+        return;
+    }
+
+    const resultado = await generarDiplomaImagen();
+
+    if (!resultado) {
+
+        alert(
+            "No se pudo preparar el diploma. Revisá los archivos de imagen e intentá nuevamente."
+        );
+
+        return;
+
+    }
+
+    mostrarPantalla("pantalla5", "generar");
+
+}
+
+
+// ======================================
+// ESPERAR CARGA DE IMAGEN
+// ======================================
+
+function esperarImagen(img) {
+
+    return new Promise((resolve, reject) => {
+
+        if (img.complete && img.naturalWidth > 0) {
+            resolve();
+            return;
+        }
+
+        img.onload = () => {
+
+            if (img.naturalWidth > 0) {
+                resolve();
+            } else {
+                reject(new Error("Imagen sin dimensiones: " + img.src));
+            }
+
+        };
+
+        img.onerror = () => {
+
+            reject(new Error("No se pudo cargar: " + img.src));
+
+        };
+
+    });
+
+}
+
+
+// ======================================
+// GENERAR DIPLOMA EN HTML
+// NO UTILIZA CANVAS NI TOBLOB
+// ======================================
+
+async function generarDiplomaImagen() {
+
+    try {
+
+        errorGeneracionDiploma = "";
+
+        const fondo = document.getElementById("diplomaFondo");
+        const nombre = document.getElementById("diplomaNombre");
+        const foto = document.getElementById("diplomaFoto");
+        const pergamino = document.getElementById("diplomaPergamino");
+        const fecha = document.getElementById("diplomaFecha");
+
+        // Esperar el fondo.
+        await esperarImagen(fondo);
+
+        // Ajustar el área del diploma a su proporción original.
+        // Se amplía todo lo posible sin deformarlo y queda centrado
+        // dentro de una hoja A4 vertical.
+        const contenido = document.getElementById("diplomaContenido");
+        const proporcion = fondo.naturalWidth / fondo.naturalHeight;
+
+        let anchoMm = 190;
+        let altoMm = anchoMm / proporcion;
+
+        if (altoMm > 297) {
+            altoMm = 297;
+            anchoMm = altoMm * proporcion;
+        }
+
+        contenido.style.width = anchoMm + "mm";
+        contenido.style.height = altoMm + "mm";
+
+
+        // =================================
+        // NOMBRE
+        // =================================
+
+        const nombreFinal = (
+            nombreExplorador || "EXPLORADOR"
+        ).trim().substring(0, 10).toLocaleUpperCase("es-AR");
+
+        nombre.textContent = nombreFinal;
+
+
+        // =================================
+        // FECHA Y UBICACIÓN
+        // =================================
+
+        const fechaFinal = fechaDiploma || new Date().toLocaleDateString("es-AR");
+
+        fecha.textContent = ubicacionExplorador
+            ? ubicacionExplorador + "  |  " + fechaFinal
+            : fechaFinal;
+
+
+        // =================================
+        // FOTO O PERGAMINO
+        // =================================
+
+        if (fotografiaExplorador) {
+
+            foto.style.display = "block";
+            pergamino.style.display = "none";
+
+            foto.src = fotografiaExplorador;
+
+            await esperarImagen(foto);
+
+            // Elegir automáticamente el conjunto de medidas
+            // correspondiente a la orientación de la selfie.
+
+            foto.classList.remove("foto-vertical", "foto-horizontal");
+
+            const vertical = foto.naturalHeight >= foto.naturalWidth;
+
+            if (vertical) {
+
+                foto.classList.add("foto-vertical");
+
+            } else {
+
+                foto.classList.add("foto-horizontal");
+
+            }
+
+        } else {
+
+            foto.style.display = "none";
+            pergamino.style.display = "block";
+
+            await esperarImagen(pergamino);
+
+        }
+
+        return true;
+
+    } catch (error) {
+
+        errorGeneracionDiploma =
+            error && error.message ? error.message : String(error);
+
+        console.error("ERROR AL PREPARAR EL DIPLOMA:", error);
+
+        return false;
+
+    }
+
+}
+
+
+// ======================================
+// DIPLOMA 5
+// IMPRIMIR / GUARDAR COMO PDF
+// ======================================
+
+document.getElementById("abrirDiploma").addEventListener("click", async () => {
+
+    const boton = document.getElementById("abrirDiploma");
+
+    if (boton.disabled) return;
+    boton.disabled = true;
+
+    try {
+
+        let resultado = true;
+
+        if (promesaGeneracionDiploma) {
+            resultado = await promesaGeneracionDiploma;
+        } else {
+            resultado = await generarDiplomaImagen();
+        }
+
+        if (!resultado) {
+            throw new Error(
+                errorGeneracionDiploma || "No se pudo preparar el diploma."
+            );
+        }
+
+        const fondo = document.getElementById("diplomaFondo");
+
+        if (!fondo.complete || !fondo.naturalWidth) {
+            throw new Error("No se pudo cargar diploma_final.jpg");
+        }
+
+        // Esperar a que el navegador termine de actualizar el diploma.
+        await new Promise(resolve => requestAnimationFrame(() => {
+            requestAnimationFrame(resolve);
+        }));
+
+        esperandoFinImpresion = true;
+        window.print();
+
+    } catch (error) {
+
+        esperandoFinImpresion = false;
+        console.error("Error al preparar la impresión:", error);
+
+        alert(
+            "No se pudo preparar el diploma.\\n\\n" +
+            (error.message || error)
+        );
+
+    } finally {
+
+        boton.disabled = false;
+
+    }
+
+});
+
+
+// ======================================
+// REINICIAR DESPUÉS DE IMPRIMIR O CERRAR
+// EL CUADRO DE IMPRESIÓN
+// ======================================
+
+function volverAlInicioDespuesDeImprimir() {
+
+    if (!esperandoFinImpresion) return;
+
+    esperandoFinImpresion = false;
+
+    audioActual.pause();
+    audioActual.currentTime = 0;
+    audioActual.onended = null;
+    audioActual.onerror = null;
+
+    cerrarCamara();
+    reiniciarDatosDiploma();
+
+    campoClave.value = "";
+    mensajeError.classList.remove("visible");
+
+    document.getElementById("botonAyuda").classList.remove("activo");
+
+    mostrarPantalla("pantallaInicial");
+
+    window.scrollTo(0, 0);
+}
+
+// Evento estándar al cerrar la vista previa o el diálogo de impresión.
+window.addEventListener("afterprint", volverAlInicioDespuesDeImprimir);
+
+// Respaldo para navegadores que regresan el foco al cerrar la impresión.
+window.addEventListener("focus", () => {
+    if (esperandoFinImpresion) {
+        setTimeout(volverAlInicioDespuesDeImprimir, 350);
+    }
+});
+
+
+// ======================================
+// VOLVER A SCANNER MIND
+// SOLAMENTE DESDE PANTALLA INICIAL
+// ======================================
+
+document.getElementById("volver").addEventListener("click", () => {
+
+    audioActual.pause();
+
+    cerrarCamara();
+
+    window.parent.postMessage(
+        { type: "READMIND_CLOSE_CONTENT" },
+        "*"
+    );
+
+});
+
+</script>
+
+</body>
+</html>
