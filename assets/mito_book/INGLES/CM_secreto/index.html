@@ -174,7 +174,7 @@
     ========================================== */
 
     --final-nombre-x: 40%;
-    --final-nombre-y: 71.8%;
+    --final-nombre-y: 71.6%;
 
     --final-nombre-ancho: 20%;
     --final-nombre-alto: 4%;
@@ -192,7 +192,7 @@
     ========================================== */
 
     --final-fecha-x: 23%;
-    --final-fecha-y: 79%;
+    --final-fecha-y: 80%;
 
     --final-fecha-ancho: 54%;
     --final-fecha-alto: 5%;
@@ -1084,7 +1084,7 @@ button:focus-visible {
         type="text"
         id="nombreIngresado"
         maxlength="10"
-        placeholder="¿TU NOMBRE?"
+        placeholder="¿YOUR NAME?"
         autocomplete="off"
         autocapitalize="characters"
         spellcheck="false"
@@ -1113,12 +1113,12 @@ button:focus-visible {
 
     <button id="fotoSi"
             class="zona-boton"
-            aria-label="Quiero sacarme una foto">
+            aria-label="I want to take a photo of myself">
     </button>
 
     <button id="fotoNo"
             class="zona-boton"
-            aria-label="No quiero foto">
+            aria-label="I don't want a photo">
     </button>
 
 </div>
@@ -1139,12 +1139,12 @@ button:focus-visible {
 
     <button id="reintentarFoto"
             class="zona-boton"
-            aria-label="Reintentar foto">
+            aria-label="Retry photo">
     </button>
 
     <button id="continuarFoto"
             class="zona-boton"
-            aria-label="Aceptar foto">
+            aria-label="Accept photo">
     </button>
 
 </div>
@@ -1225,7 +1225,7 @@ button:focus-visible {
 <div id="ventanaCamara">
 
     <div id="mensajeCamara">
-        ¡SONREÍ, EXPLORADOR!
+        SMILE EXPLORER!
     </div>
 
     <video id="videoCamara"
@@ -1236,11 +1236,11 @@ button:focus-visible {
     <div class="controles-camara">
 
         <button id="tomarFoto" class="boton-camara">
-            SACAR FOTO
+            TAKE A PHOTO
         </button>
 
         <button id="cancelarCamara" class="boton-camara">
-            CANCELAR
+            CANCEL
         </button>
 
     </div>
@@ -1492,7 +1492,7 @@ function reiniciarDatosDiploma() {
 
     document.getElementById("nombreIngresado").value = "";
 
-    document.getElementById("nombreIngresado").placeholder = "¿TU NOMBRE?";
+    document.getElementById("nombreIngresado").placeholder = "¿YOUR NAME?";
 
     document.getElementById("fotoPreview").src = "";
 
@@ -1736,7 +1736,7 @@ document.getElementById("nombreSi").addEventListener("click", () => {
     if (!nombreExplorador) {
 
         nombreIngresado.value = "";
-        nombreIngresado.placeholder = "¿TU NOMBRE?";
+        nombreIngresado.placeholder = "¿YOUR NAME?";
         nombreIngresado.focus();
 
         return;
@@ -1972,7 +1972,7 @@ document.getElementById("continuarFoto").addEventListener("click", () => {
 
     if (!fotografiaExplorador) {
 
-        alert("Primero tenés que sacarte una foto.");
+        alert("First, you have to take a photo of yourself.");
 
         return;
 
@@ -2045,7 +2045,7 @@ function obtenerUbicacion() {
 
     const estado = document.getElementById("estadoUbicacion");
 
-    estado.textContent = "BUSCANDO UBICACIÓN...";
+    estado.textContent = "SEARCHING FOR LOCATION...";
 
     estado.style.display = "block";
 
