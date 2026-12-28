@@ -424,7 +424,7 @@ window.READMIND_TARGETS = [
     name: 'ENERO',
     book: 'Colores Mitológicos',
     description: '¡Lo encontramos! Descubrí el almanaque de enero.',
-    image: './assets/mito/37.jpg',
+    image: './assets/mito/38.jpg',
     cover: './assets/mito_book/CM_calendario/portada1.png',
     audio: './assets/mito_book/CM_calendario/audio1.mp3',
     page: './assets/mito_book/CM_calendario/index1.html'
@@ -435,6 +435,7 @@ window.READMIND_TARGETS = [
     name: 'FEBRERO',
     book: 'Colores Mitológicos',
     description: '¡Lo encontramos! Descubrí el almanaque de febrero.',
+    image: './assets/mito/39.jpg',
     cover: './assets/mito_book/CM_calendario/portada2.png',
     audio: './assets/mito_book/CM_calendario/audio2.mp3',
     page: './assets/mito_book/CM_calendario/index2.html'
@@ -445,6 +446,7 @@ window.READMIND_TARGETS = [
     name: 'MARZO',
     book: 'Colores Mitológicos',
     description: '¡Lo encontramos! Descubrí el almanaque de marzo.',
+    image: './assets/mito/40.jpg',
     cover: './assets/mito_book/CM_calendario/portada3.png',
     audio: './assets/mito_book/CM_calendario/audio3.mp3',
     page: './assets/mito_book/CM_calendario/index3.html'
@@ -455,6 +457,7 @@ window.READMIND_TARGETS = [
     name: 'ABRIL',
     book: 'Colores Mitológicos',
     description: '¡Lo encontramos! Descubrí el almanaque de abril.',
+    image: './assets/mito/41.jpg',
     cover: './assets/mito_book/CM_calendario/portada4.png',
     audio: './assets/mito_book/CM_calendario/audio4.mp3',
     page: './assets/mito_book/CM_calendario/index4.html'
@@ -465,6 +468,7 @@ window.READMIND_TARGETS = [
     name: 'MAYO',
     book: 'Colores Mitológicos',
     description: '¡Lo encontramos! Descubrí el almanaque de mayo.',
+    image: './assets/mito/42.jpg',
     cover: './assets/mito_book/CM_calendario/portada5.png',
     audio: './assets/mito_book/CM_calendario/audio5.mp3',
     page: './assets/mito_book/CM_calendario/index5.html'
@@ -475,6 +479,7 @@ window.READMIND_TARGETS = [
     name: 'JUNIO',
     book: 'Colores Mitológicos',
     description: '¡Lo encontramos! Descubrí el almanaque de junio.',
+    image: './assets/mito/43.jpg',
     cover: './assets/mito_book/CM_calendario/portada6.png',
     audio: './assets/mito_book/CM_calendario/audio6.mp3',
     page: './assets/mito_book/CM_calendario/index6.html'
@@ -485,6 +490,7 @@ window.READMIND_TARGETS = [
     name: 'JULIO',
     book: 'Colores Mitológicos',
     description: '¡Lo encontramos! Descubrí el almanaque de julio.',
+    image: './assets/mito/44.jpg',
     cover: './assets/mito_book/CM_calendario/portada7.png',
     audio: './assets/mito_book/CM_calendario/audio7.mp3',
     page: './assets/mito_book/CM_calendario/index7.html'
@@ -495,6 +501,7 @@ window.READMIND_TARGETS = [
     name: 'AGOSTO',
     book: 'Colores Mitológicos',
     description: '¡Lo encontramos! Descubrí el almanaque de agosto.',
+    image: './assets/mito/45.jpg',
     cover: './assets/mito_book/CM_calendario/portada8.png',
     audio: './assets/mito_book/CM_calendario/audio8.mp3',
     page: './assets/mito_book/CM_calendario/index8.html'
@@ -505,6 +512,7 @@ window.READMIND_TARGETS = [
     name: 'SEPTIEMBRE',
     book: 'Colores Mitológicos',
     description: '¡Lo encontramos! Descubrí el almanaque de septiembre.',
+    image: './assets/mito/46.jpg',
     cover: './assets/mito_book/CM_calendario/portada9.png',
     audio: './assets/mito_book/CM_calendario/audio9.mp3',
     page: './assets/mito_book/CM_calendario/index9.html'
@@ -515,6 +523,7 @@ window.READMIND_TARGETS = [
     name: 'OCTUBRE',
     book: 'Colores Mitológicos',
     description: '¡Lo encontramos! Descubrí el almanaque de octubre.',
+    image: './assets/mito/47.jpg',
     cover: './assets/mito_book/CM_calendario/portada10.png',
     audio: './assets/mito_book/CM_calendario/audio10.mp3',
     page: './assets/mito_book/CM_calendario/index10.html'
@@ -525,6 +534,7 @@ window.READMIND_TARGETS = [
     name: 'NOVIEMBRE',
     book: 'Colores Mitológicos',
     description: '¡Lo encontramos! Descubrí el almanaque de noviembre.',
+    image: './assets/mito/48.jpg',
     cover: './assets/mito_book/CM_calendario/portada11.png',
     audio: './assets/mito_book/CM_calendario/audio11.mp3',
     page: './assets/mito_book/CM_calendario/index11.html'
@@ -535,6 +545,7 @@ window.READMIND_TARGETS = [
     name: 'DICIEMBRE',
     book: 'Colores Mitológicos',
     description: '¡Lo encontramos! Descubrí el almanaque de diciembre.',
+    image: './assets/mito/49.jpg',
     cover: './assets/mito_book/CM_calendario/portada12.png',
     audio: './assets/mito_book/CM_calendario/audio12.mp3',
     page: './assets/mito_book/CM_calendario/index12.html'
@@ -545,6 +556,7 @@ window.READMIND_TARGETS = [
     name: 'CALENDARIOS',
     book: 'Colores Mitológicos',
     description: '¡Lo encontramos! Entrá para descargar el calendario mensual.',
+    image: './assets/mito/50.jpg',
     image: './assets/mito_book/CM_calendario/portada13.png',
     audio: './assets/mito_book/CM_calendario/audio13.mp3',
     page: './assets/mito_book/CM_calendario/index13.html'
@@ -555,7 +567,7 @@ window.READMIND_TARGETS = [
     name: 'SPHINX',
     book: 'Mythological Colors',
     description: 'We found it! Discover its history and its secret.',
-    image: './assets/mito/38.jpg',
+    image: './assets/mito/1.jpg',
     cover: './assets/mito_book/INGLES/CM/CM_portada1.png',
     audio: './assets/mito_book/INGLES/CM/CM_audio1.mp3',
     page: './assets/mito_book/INGLES/CM/CM1.html'
@@ -566,7 +578,7 @@ window.READMIND_TARGETS = [
     name: 'ANUBIS',
     book: 'Mythological Colors',
     description: 'We found it! Discover its history and its secret.',
-    image: './assets/mito/39.jpg',
+    image: './assets/mito/2.jpg',
     cover: './assets/mito_book/INGLES/CM/CM_portada2.png',
     audio: './assets/mito_book/INGLES/CM/CM_audio2.mp3',
     page: './assets/mito_book/INGLES/CM/CM2.html'
@@ -577,7 +589,7 @@ window.READMIND_TARGETS = [
     name: 'MANTICORE',
     book: 'Mythological Colors',
     description: 'We found it! Discover its history and its secret.',
-    image: './assets/mito/40.jpg',
+    image: './assets/mito/3.jpg',
     cover: './assets/mito_book/INGLES/CM/CM_portada3.png',
     audio: './assets/mito_book/INGLES/CM/CM_audio3.mp3',
     page: './assets/mito_book/INGLES/CM/CM3.html'
@@ -588,7 +600,7 @@ window.READMIND_TARGETS = [
     name: 'CERBERUS',
     book: 'Mythological Colors',
     description: 'We found it! Discover its history and its secret.',
-    image: './assets/mito/41.jpg',
+    image: './assets/mito/4.jpg',
     cover: './assets/mito_book/INGLES/CM/CM_portada4.png',
     audio: './assets/mito_book/INGLES/CM/CM_audio4.mp3',
     page: './assets/mito_book/INGLES/CM/CM4.html'
@@ -599,7 +611,7 @@ window.READMIND_TARGETS = [
     name: 'PHOENIX',
     book: 'Mythological Colors',
     description: 'We found it! Discover its history and its secret.',
-    image: './assets/mito/42.jpg',
+    image: './assets/mito/5.jpg',
     cover: './assets/mito_book/INGLES/CM/CM_portada5.png',
     audio: './assets/mito_book/INGLES/CM/CM_audio5.mp3',
     page: './assets/mito_book/INGLES/CM/CM5.html'
@@ -610,7 +622,7 @@ window.READMIND_TARGETS = [
     name: 'MEDUSA',
     book: 'Mythological Colors',
     description: 'We found it! Discover its history and its secret.',
-    image: './assets/mito/43.jpg',
+    image: './assets/mito/6.jpg',
     cover: './assets/mito_book/INGLES/CM/CM_portada6.png',
     audio: './assets/mito_book/INGLES/CM/CM_audio6.mp3',
     page: './assets/mito_book/INGLES/CM/CM6.html'
@@ -621,7 +633,7 @@ window.READMIND_TARGETS = [
     name: 'HYDRA',
     book: 'Mythological Colors',
     description: 'We found it! Discover its history and its secret.',
-    image: './assets/mito/44.jpg',
+    image: './assets/mito/7.jpg',
     cover: './assets/mito_book/INGLES/CM/CM_portada7.png',
     audio: './assets/mito_book/INGLES/CM/CM_audio7.mp3',
     page: './assets/mito_book/INGLES/CM/CM7.html'
@@ -632,7 +644,7 @@ window.READMIND_TARGETS = [
     name: 'MINOTAUR',
     book: 'Mythological Colors',
     description: 'We found it! Discover its history and its secret.',
-    image: './assets/mito/45.jpg',
+    image: './assets/mito/8.jpg',
     cover: './assets/mito_book/INGLES/CM/CM_portada8.png',
     audio: './assets/mito_book/INGLES/CM/CM_audio8.mp3',
     page: './assets/mito_book/INGLES/CM/CM8.html'
@@ -643,7 +655,7 @@ window.READMIND_TARGETS = [
     name: 'CHIMERA',
     book: 'Mythological Colors',
     description: 'We found it! Discover its history and its secret.',
-    image: './assets/mito/46.jpg',
+    image: './assets/mito/9.jpg',
     cover: './assets/mito_book/INGLES/CM/CM_portada9.png',
     audio: './assets/mito_book/INGLES/CM/CM_audio9.mp3',
     page: './assets/mito_book/INGLES/CM/CM9.html'
@@ -654,7 +666,7 @@ window.READMIND_TARGETS = [
     name: 'CYCLOPS',
     book: 'Mythological Colors',
     description: 'We found it! Discover its history and its secret.',
-    image: './assets/mito/47.jpg',
+    image: './assets/mito/10.jpg',
     cover: './assets/mito_book/INGLES/CM/CM_portada10.png',
     audio: './assets/mito_book/INGLES/CM/CM_audio10.mp3',
     page: './assets/mito_book/INGLES/CM/CM10.html'
@@ -665,7 +677,7 @@ window.READMIND_TARGETS = [
     name: 'DRAGON',
     book: 'Mythological Colors',
     description: 'We found it! Discover its history and its secret.',
-    image: './assets/mito/48.jpg',
+    image: './assets/mito/11.jpg',
     cover: './assets/mito_book/INGLES/CM/CM_portada11.png',
     audio: './assets/mito_book/INGLES/CM/CM_audio11.mp3',
     page: './assets/mito_book/INGLES/CM/CM11.html'
@@ -676,7 +688,7 @@ window.READMIND_TARGETS = [
     name: 'WEREWOLF',
     book: 'Mythological Colors',
     description: 'We found it! Discover its history and its secret.',
-    image: './assets/mito/49.jpg',
+    image: './assets/mito/12.jpg',
     cover: './assets/mito_book/INGLES/CM/CM_portada12.png',
     audio: './assets/mito_book/INGLES/CM/CM_audio12.mp3',
     page: './assets/mito_book/INGLES/CM/CM12.html'
@@ -687,7 +699,7 @@ window.READMIND_TARGETS = [
     name: 'VAMPIRE',
     book: 'Mythological Colors',
     description: 'We found it! Discover its history and its secret.',
-    image: './assets/mito/50.jpg',
+    image: './assets/mito/13.jpg',
     cover: './assets/mito_book/INGLES/CM/CM_portada13.png',
     audio: './assets/mito_book/INGLES/CM/CM_audio13.mp3',
     page: './assets/mito_book/INGLES/CM/CM13.html'
@@ -698,7 +710,7 @@ window.READMIND_TARGETS = [
     name: 'GARGOYLE',
     book: 'Mythological Colors',
     description: 'We found it! Discover its history and its secret.',
-    image: './assets/mito/51.jpg',
+    image: './assets/mito/14.jpg',
     cover: './assets/mito_book/INGLES/CM/CM_portada14.png',
     audio: './assets/mito_book/INGLES/CM/CM_audio14.mp3',
     page: './assets/mito_book/INGLES/CM/CM14.html'
@@ -709,7 +721,7 @@ window.READMIND_TARGETS = [
     name: 'FAUN',
     book: 'Mythological Colors',
     description: 'We found it! Discover its history and its secret.',
-    image: './assets/mito/52.jpg',
+    image: './assets/mito/15.jpg',
     cover: './assets/mito_book/INGLES/CM/CM_portada15.png',
     audio: './assets/mito_book/INGLES/CM/CM_audio15.mp3',
     page: './assets/mito_book/INGLES/CM/CM15.html'
@@ -720,7 +732,7 @@ window.READMIND_TARGETS = [
     name: 'JÖRMUNGARDR',
     book: 'Mythological Colors',
     description: 'We found it! Discover its history and its secret.',
-    image: './assets/mito/53.jpg',
+    image: './assets/mito/16.jpg',
     cover: './assets/mito_book/INGLES/CM/CM_portada16.png',
     audio: './assets/mito_book/INGLES/CM/CM_audio16.mp3',
     page: './assets/mito_book/INGLES/CM/CM16.html'
@@ -731,7 +743,7 @@ window.READMIND_TARGETS = [
     name: 'KRAKEN',
     book: 'Mythological Colors',
     description: 'We found it! Discover its history and its secret.',
-    image: './assets/mito/54.jpg',
+    image: './assets/mito/17.jpg',
     cover: './assets/mito_book/INGLES/CM/CM_portada17.png',
     audio: './assets/mito_book/INGLES/CM/CM_audio17.mp3',
     page: './assets/mito_book/INGLES/CM/CM17.html'
@@ -742,7 +754,7 @@ window.READMIND_TARGETS = [
     name: 'DULLAHAN',
     book: 'Mythological Colors',
     description: 'We found it! Discover its history and its secret.',
-    image: './assets/mito/55.jpg',
+    image: './assets/mito/18.jpg',
     cover: './assets/mito_book/INGLES/CM/CM_portada18.png',
     audio: './assets/mito_book/INGLES/CM/CM_audio18.mp3',
     page: './assets/mito_book/INGLES/CM/CM18.html'
@@ -753,7 +765,7 @@ window.READMIND_TARGETS = [
     name: 'BANSHEE',
     book: 'Mythological Colors',
     description: 'We found it! Discover its history and its secret.',
-    image: './assets/mito/56.jpg',
+    image: './assets/mito/19.jpg',
     cover: './assets/mito_book/INGLES/CM/CM_portada19.png',
     audio: './assets/mito_book/INGLES/CM/CM_audio19.mp3',
     page: './assets/mito_book/INGLES/CM/CM19.html'
@@ -764,7 +776,7 @@ window.READMIND_TARGETS = [
     name: 'SELKI',
     book: 'Mythological Colors',
     description: 'We found it! Discover its history and its secret.',
-    image: './assets/mito/57.jpg',
+    image: './assets/mito/20.jpg',
     cover: './assets/mito_book/INGLES/CM/CM_portada20.png',
     audio: './assets/mito_book/INGLES/CM/CM_audio20.mp3',
     page: './assets/mito_book/INGLES/CM/CM20.html'
@@ -775,7 +787,7 @@ window.READMIND_TARGETS = [
     name: 'TIAMAT',
     book: 'Mythological Colors',
     description: 'We found it! Discover its history and its secret.',
-    image: './assets/mito/58.jpg',
+    image: './assets/mito/21.jpg',
     cover: './assets/mito_book/INGLES/CM/CM_portada21.png',
     audio: './assets/mito_book/INGLES/CM/CM_audio21.mp3',
     page: './assets/mito_book/INGLES/CM/CM21.html'
@@ -786,7 +798,7 @@ window.READMIND_TARGETS = [
     name: 'WENDIGO',
     book: 'Mythological Colors',
     description: 'We found it! Discover its history and its secret.',
-    image: './assets/mito/59.jpg',
+    image: './assets/mito/22.jpg',
     cover: './assets/mito_book/INGLES/CM/CM_portada22.png',
     audio: './assets/mito_book/INGLES/CM/CM_audio22.mp3',
     page: './assets/mito_book/INGLES/CM/CM22.html'
@@ -797,7 +809,7 @@ window.READMIND_TARGETS = [
     name: 'YETI',
     book: 'Mythological Colors',
     description: 'We found it! Discover its history and its secret.',
-    image: './assets/mito/60.jpg',
+    image: './assets/mito/23.jpg',
     cover: './assets/mito_book/INGLES/CM/CM_portada23.png',
     audio: './assets/mito_book/INGLES/CM/CM_audio23.mp3',
     page: './assets/mito_book/INGLES/CM/CM23.html'
@@ -808,7 +820,7 @@ window.READMIND_TARGETS = [
     name: 'KITSUNE',
     book: 'Mythological Colors',
     description: 'We found it! Discover its history and its secret.',
-    image: './assets/mito/61.jpg',
+    image: './assets/mito/24.jpg',
     cover: './assets/mito_book/INGLES/CM/CM_portada24.png',
     audio: './assets/mito_book/INGLES/CM/CM_audio24.mp3',
     page: './assets/mito_book/INGLES/CM/CM24.html'
@@ -819,7 +831,7 @@ window.READMIND_TARGETS = [
     name: 'KAPPA',
     book: 'Mythological Colors',
     description: 'We found it! Discover its history and its secret.',
-    image: './assets/mito/62.jpg',
+    image: './assets/mito/25.jpg',
     cover: './assets/mito_book/INGLES/CM/CM_portada25.png',
     audio: './assets/mito_book/INGLES/CM/CM_audio25.mp3',
     page: './assets/mito_book/INGLES/CM/CM25.html'
@@ -830,7 +842,7 @@ window.READMIND_TARGETS = [
     name: 'ONI',
     book: 'Mythological Colors',
     description: 'We found it! Discover its history and its secret.',
-    image: './assets/mito/63.jpg',
+    image: './assets/mito/26.jpg',
     cover: './assets/mito_book/INGLES/CM/CM_portada26.png',
     audio: './assets/mito_book/INGLES/CM/CM_audio26.mp3',
     page: './assets/mito_book/INGLES/CM/CM26.html'
@@ -841,7 +853,7 @@ window.READMIND_TARGETS = [
     name: 'CHUPACABRA',
     book: 'Mythological Colors',
     description: 'We found it! Discover its history and its secret.',
-    image: './assets/mito/64.jpg',
+    image: './assets/mito/27.jpg',
     cover: './assets/mito_book/INGLES/CM/CM_portada27.png',
     audio: './assets/mito_book/INGLES/CM/CM_audio27.mp3',
     page: './assets/mito_book/INGLES/CM/CM27.html'
@@ -852,7 +864,7 @@ window.READMIND_TARGETS = [
     name: 'GARUDA',
     book: 'Mythological Colors',
     description: 'We found it! Discover its history and its secret.',
-    image: './assets/mito/65.jpg',
+    image: './assets/mito/28.jpg',
     cover: './assets/mito_book/INGLES/CM/CM_portada28.png',
     audio: './assets/mito_book/INGLES/CM/CM_audio28.mp3',
     page: './assets/mito_book/INGLES/CM/CM28.html'
@@ -863,7 +875,7 @@ window.READMIND_TARGETS = [
     name: 'BASILISK',
     book: 'Mythological Colors',
     description: 'We found it! Discover its history and its secret.',
-    image: './assets/mito/66.jpg',
+    image: './assets/mito/29.jpg',
     cover: './assets/mito_book/INGLES/CM/CM_portada29.png',
     audio: './assets/mito_book/INGLES/CM/CM_audio29.mp3',
     page: './assets/mito_book/INGLES/CM/CM29.html'
@@ -874,7 +886,7 @@ window.READMIND_TARGETS = [
     name: 'ALICORN',
     book: 'Mythological Colors',
     description: 'We found it! Discover its history and its secret.',
-    image: './assets/mito/67.jpg',
+    image: './assets/mito/30.jpg',
     cover: './assets/mito_book/INGLES/CM/CM_portada30.png',
     audio: './assets/mito_book/INGLES/CM/CM_audio30.mp3',
     page: './assets/mito_book/INGLES/CM/CM30.html'
@@ -885,7 +897,7 @@ window.READMIND_TARGETS = [
     name: 'SECRET',
     book: 'Mythological Colors',
     description: 'We found it! Discover the final secret.',
-    image: './assets/mito/68.jpg',
+    image: './assets/mito/81.jpg',
     cover: './assets/mito_book/INGLES/CM_secreto/portada.png',
     audio: './assets/mito_book/INGLES/CM_secreto/error.mp3',
     page: './assets/mito_book/INGLES/CM_secreto/index.html'
@@ -896,7 +908,7 @@ window.READMIND_TARGETS = [
     name: 'MYTHOLOGICAL MAP',
     book: 'Mythological Colors',
     description: 'We found it! Let’s travel the world together.',
-    image: './assets/mito/69.jpg',
+    image: './assets/mito/82.jpg',
     cover: './assets/mito_book/INGLES/CM_mapa/portada.png',
     audio: './assets/mito_book/INGLES/CM_mapa/audio.mp3',
     page: './assets/mito_book/INGLES/CM_mapa/index.html'
@@ -907,7 +919,7 @@ window.READMIND_TARGETS = [
     name: 'DID YOU KNOW THIS?',
     book: 'Mythological Colors',
     description: 'We found it! Discover more of their stories.',
-    image: './assets/mito/70.jpg',
+    image: './assets/mito/83.jpg',
     cover: './assets/mito_book/INGLES/CM_sabias/portada.png',
     audio: './assets/mito_book/INGLES/CM_sabias/audio.mp3',
     page: './assets/mito_book/INGLES/CM_sabias/index.html'
@@ -918,7 +930,7 @@ window.READMIND_TARGETS = [
     name: 'TICTAC',
     book: 'Mythological Colors',
     description: 'We found it! Mythological Chronometer.',
-    image: './assets/mito/71.jpg',
+    image: './assets/mito/84.jpg',
     cover: './assets/mito_book/INGLES/CM_tictac/portada.png',
     audio: './assets/mito_book/INGLES/CM_tictac/audio.mp3',
     page: './assets/mito_book/INGLES/CM_tictac/index.html'
@@ -929,7 +941,7 @@ window.READMIND_TARGETS = [
     name: 'THE MYTHOLOGICAL JOURNEY',
     book: 'Mythological Colors',
     description: 'We found it! Let’s travel while we play.',
-    image: './assets/mito/72.jpg',
+    image: './assets/mito/85.jpg',
     cover: './assets/mito_book/INGLES/CM_juego/portada.png',
     audio: './assets/mito_book/INGLES/CM_juego/audio.mp3',
     page: './assets/mito_book/INGLES/CM_juego/index.html'
@@ -940,7 +952,7 @@ window.READMIND_TARGETS = [
     name: 'DICTIONARY',
     book: 'Mythological Colors',
     description: 'We found it! Discover the meanings of words.',
-    image: './assets/mito/73.jpg',
+    image: './assets/mito/86.jpg',
     cover: './assets/mito_book/INGLES/CM_dic/portada.png',
     audio: './assets/mito_book/INGLES/CM_dic/audio.mp3',
     page: './assets/mito_book/INGLES/CM_dic/index.html'
@@ -951,7 +963,7 @@ window.READMIND_TARGETS = [
     name: 'MUSIC',
     book: 'Mythological Colors',
     description: 'We found it! Dance with us.',
-    image: './assets/mito/74.jpg',
+    image: './assets/mito/87.jpg',
     cover: './assets/mito_book/INGLES/CM_musica/portada.png',
     audio: './assets/mito_book/INGLES/CM_musica/audio.mp3',
     page: './assets/mito_book/INGLES/CM_musica/index.html'
@@ -962,6 +974,7 @@ window.READMIND_TARGETS = [
     name: 'JANUARY',
     book: 'Mythological Colors',
     description: 'We found it! Discover the january calendar.',
+    image: './assets/mito/87.jpg',
     cover: './assets/mito_book/INGLES/CM_calendario/portada1.png',
     audio: './assets/mito_book/INGLES/CM_calendario/audio1.mp3',
     page: './assets/mito_book/INGLES/CM_calendario/index1.html'
@@ -972,6 +985,7 @@ window.READMIND_TARGETS = [
     name: 'FEBRUARY',
     book: 'Mythological Colors',
     description: 'We found it! Discover the february calendar.',
+    image: './assets/mito/88.jpg',
     cover: './assets/mito_book/INGLES/CM_calendario/portada2.png',
     audio: './assets/mito_book/INGLES/CM_calendario/audio2.mp3',
     page: './assets/mito_book/INGLES/CM_calendario/index2.html'
@@ -982,6 +996,7 @@ window.READMIND_TARGETS = [
     name: 'MARCH',
     book: 'Mythological Colors',
     description: 'We found it! Discover the march calendar.',
+    image: './assets/mito/89.jpg',
     cover: './assets/mito_book/INGLES/CM_calendario/portada3.png',
     audio: './assets/mito_book/INGLES/CM_calendario/audio3.mp3',
     page: './assets/mito_book/INGLES/CM_calendario/index3.html'
@@ -992,6 +1007,7 @@ window.READMIND_TARGETS = [
     name: 'APRIL',
     book: 'Mythological Colors',
     description: 'We found it! Discover the april calendar.',
+    image: './assets/mito/90.jpg',
     cover: './assets/mito_book/INGLES/CM_calendario/portada4.png',
     audio: './assets/mito_book/INGLES/CM_calendario/audio4.mp3',
     page: './assets/mito_book/INGLES/CM_calendario/index4.html'
@@ -1002,6 +1018,7 @@ window.READMIND_TARGETS = [
     name: 'MAY',
     book: 'Mythological Colors',
     description: 'We found it! Discover the may calendar.',
+    image: './assets/mito/91.jpg',
     cover: './assets/mito_book/INGLES/CM_calendario/portada5.png',
     audio: './assets/mito_book/INGLES/CM_calendario/audio5.mp3',
     page: './assets/mito_book/INGLES/CM_calendario/index5.html'
@@ -1012,6 +1029,7 @@ window.READMIND_TARGETS = [
     name: 'JUNE',
     book: 'Mythological Colors',
     description: 'We found it! Discover the june calendar.',
+    image: './assets/mito/92.jpg',
     cover: './assets/mito_book/INGLES/CM_calendario/portada6.png',
     audio: './assets/mito_book/INGLES/CM_calendario/audio6.mp3',
     page: './assets/mito_book/INGLES/CM_calendario/index6.html'
@@ -1022,6 +1040,7 @@ window.READMIND_TARGETS = [
     name: 'JULY',
     book: 'Mythological Colors',
     description: 'We found it! Discover the july calendar.',
+    image: './assets/mito/93.jpg',
     cover: './assets/mito_book/INGLES/CM_calendario/portada7.png',
     audio: './assets/mito_book/INGLES/CM_calendario/audio7.mp3',
     page: './assets/mito_book/INGLES/CM_calendario/index7.html'
@@ -1032,6 +1051,7 @@ window.READMIND_TARGETS = [
     name: 'AUGUST',
     book: 'Mythological Colors',
     description: 'We found it! Discover the august calendar.',
+    image: './assets/mito/94.jpg',
     cover: './assets/mito_book/INGLES/CM_calendario/portada8.png',
     audio: './assets/mito_book/INGLES/CM_calendario/audio8.mp3',
     page: './assets/mito_book/INGLES/CM_calendario/index8.html'
@@ -1042,6 +1062,7 @@ window.READMIND_TARGETS = [
     name: 'SEPTEMBER',
     book: 'Mythological Colors',
     description: 'We found it! Discover the september calendar.',
+    image: './assets/mito/95.jpg',
     cover: './assets/mito_book/INGLES/CM_calendario/portada9.png',
     audio: './assets/mito_book/INGLES/CM_calendario/audio9.mp3',
     page: './assets/mito_book/INGLES/CM_calendario/index9.html'
@@ -1052,6 +1073,7 @@ window.READMIND_TARGETS = [
     name: 'OCTOBER',
     book: 'Mythological Colors',
     description: 'We found it! Discover the october calendar.',
+    image: './assets/mito/96.jpg',
     cover: './assets/mito_book/INGLES/CM_calendario/portada10.png',
     audio: './assets/mito_book/INGLES/CM_calendario/audio10.mp3',
     page: './assets/mito_book/INGLES/CM_calendario/index10.html'
@@ -1062,6 +1084,7 @@ window.READMIND_TARGETS = [
     name: 'NOVEMBER',
     book: 'Mythological Colors',
     description: 'We found it! Discover the november calendar.',
+    image: './assets/mito/97.jpg',
     cover: './assets/mito_book/INGLES/CM_calendario/portada11.png',
     audio: './assets/mito_book/INGLES/CM_calendario/audio11.mp3',
     page: './assets/mito_book/INGLES/CM_calendario/index11.html'
@@ -1072,6 +1095,7 @@ window.READMIND_TARGETS = [
     name: 'DECEMBER',
     book: 'Mythological Colors',
     description: 'We found it! Discover the december calendar.',
+    image: './assets/mito/98.jpg',
     cover: './assets/mito_book/INGLES/CM_calendario/portada12.png',
     audio: './assets/mito_book/INGLES/CM_calendario/audio12.mp3',
     page: './assets/mito_book/INGLES/CM_calendario/index12.html'
@@ -1082,6 +1106,7 @@ window.READMIND_TARGETS = [
     name: 'CALENDARS',
     book: 'Mythological Colors',
     description: 'We found it! Visit the website to discover all the calendars.',
+    image: './assets/mito/99.jpg',
     cover: './assets/mito_book/INGLES/CM_calendario/portada13.png',
     audio: './assets/mito_book/INGLES/CM_calendario/audio13.mp3',
     page: './assets/mito_book/INGLES/CM_calendario/index13.html'
