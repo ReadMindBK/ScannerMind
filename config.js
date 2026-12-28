@@ -962,8 +962,9 @@ window.READMIND_TARGETS = [
     name: 'JANUARY',
     book: 'Mythological Colors',
     description: 'We found it! Discover the january calendar.',
-    image: './assets/almanaque/EN/january.jpg',
-    url: URL_ALMANAQUES
+    cover: './assets/mito_book/INGLES/CM_calendario/portada1.png',
+    audio: './assets/mito_book/INGLES/CM_calendario/audio1.mp3',
+    page: './assets/mito_book/INGLES/CM_calendario/index1.html'
   },
   {
     file: 'targets.mind',
@@ -971,8 +972,9 @@ window.READMIND_TARGETS = [
     name: 'FEBRUARY',
     book: 'Mythological Colors',
     description: 'We found it! Discover the february calendar.',
-    image: './assets/almanaque/EN/february.jpg',
-    url: URL_ALMANAQUES
+    cover: './assets/mito_book/INGLES/CM_calendario/portada2.png',
+    audio: './assets/mito_book/INGLES/CM_calendario/audio2.mp3',
+    page: './assets/mito_book/INGLES/CM_calendario/index2.html'
   },
   {
     file: 'targets.mind',
@@ -980,8 +982,9 @@ window.READMIND_TARGETS = [
     name: 'MARCH',
     book: 'Mythological Colors',
     description: 'We found it! Discover the march calendar.',
-    image: './assets/almanaque/EN/march.jpg',
-    url: URL_ALMANAQUES
+    cover: './assets/mito_book/INGLES/CM_calendario/portada3.png',
+    audio: './assets/mito_book/INGLES/CM_calendario/audio3.mp3',
+    page: './assets/mito_book/INGLES/CM_calendario/index3.html'
   },
   {
     file: 'targets.mind',
@@ -989,8 +992,9 @@ window.READMIND_TARGETS = [
     name: 'APRIL',
     book: 'Mythological Colors',
     description: 'We found it! Discover the april calendar.',
-    image: './assets/almanaque/EN/april.jpg',
-    url: URL_ALMANAQUES
+    cover: './assets/mito_book/INGLES/CM_calendario/portada4.png',
+    audio: './assets/mito_book/INGLES/CM_calendario/audio4.mp3',
+    page: './assets/mito_book/INGLES/CM_calendario/index4.html'
   },
   {
     file: 'targets.mind',
@@ -998,8 +1002,9 @@ window.READMIND_TARGETS = [
     name: 'MAY',
     book: 'Mythological Colors',
     description: 'We found it! Discover the may calendar.',
-    image: './assets/almanaque/EN/may.jpg',
-    url: URL_ALMANAQUES
+    cover: './assets/mito_book/INGLES/CM_calendario/portada5.png',
+    audio: './assets/mito_book/INGLES/CM_calendario/audio5.mp3',
+    page: './assets/mito_book/INGLES/CM_calendario/index5.html'
   },
   {
     file: 'targets.mind',
@@ -1007,8 +1012,9 @@ window.READMIND_TARGETS = [
     name: 'JUNE',
     book: 'Mythological Colors',
     description: 'We found it! Discover the june calendar.',
-    image: './assets/almanaque/EN/june.jpg',
-    url: URL_ALMANAQUES
+    cover: './assets/mito_book/INGLES/CM_calendario/portada6.png',
+    audio: './assets/mito_book/INGLES/CM_calendario/audio6.mp3',
+    page: './assets/mito_book/INGLES/CM_calendario/index6.html'
   },
   {
     file: 'targets.mind',
@@ -1016,8 +1022,9 @@ window.READMIND_TARGETS = [
     name: 'JULY',
     book: 'Mythological Colors',
     description: 'We found it! Discover the july calendar.',
-    image: './assets/almanaque/EN/july.jpg',
-    url: URL_ALMANAQUES
+    cover: './assets/mito_book/INGLES/CM_calendario/portada7.png',
+    audio: './assets/mito_book/INGLES/CM_calendario/audio7.mp3',
+    page: './assets/mito_book/INGLES/CM_calendario/index7.html'
   },
   {
     file: 'targets.mind',
@@ -1025,8 +1032,9 @@ window.READMIND_TARGETS = [
     name: 'AUGUST',
     book: 'Mythological Colors',
     description: 'We found it! Discover the august calendar.',
-    image: './assets/almanaque/EN/august.jpg',
-    url: URL_ALMANAQUES
+    cover: './assets/mito_book/INGLES/CM_calendario/portada8.png',
+    audio: './assets/mito_book/INGLES/CM_calendario/audio8.mp3',
+    page: './assets/mito_book/INGLES/CM_calendario/index8.html'
   },
   {
     file: 'targets.mind',
@@ -1034,8 +1042,9 @@ window.READMIND_TARGETS = [
     name: 'SEPTEMBER',
     book: 'Mythological Colors',
     description: 'We found it! Discover the september calendar.',
-    image: './assets/almanaque/EN/september.jpg',
-    url: URL_ALMANAQUES
+    cover: './assets/mito_book/INGLES/CM_calendario/portada9.png',
+    audio: './assets/mito_book/INGLES/CM_calendario/audio9.mp3',
+    page: './assets/mito_book/INGLES/CM_calendario/index9.html'
   },
   {
     file: 'targets.mind',
@@ -1043,8 +1052,9 @@ window.READMIND_TARGETS = [
     name: 'OCTOBER',
     book: 'Mythological Colors',
     description: 'We found it! Discover the october calendar.',
-    image: './assets/almanaque/EN/october.jpg',
-    url: URL_ALMANAQUES
+    cover: './assets/mito_book/INGLES/CM_calendario/portada10.png',
+    audio: './assets/mito_book/INGLES/CM_calendario/audio10.mp3',
+    page: './assets/mito_book/INGLES/CM_calendario/index10.html'
   },
   {
     file: 'targets.mind',
@@ -1052,8 +1062,9 @@ window.READMIND_TARGETS = [
     name: 'NOVEMBER',
     book: 'Mythological Colors',
     description: 'We found it! Discover the november calendar.',
-    image: './assets/almanaque/EN/november.jpg',
-    url: URL_ALMANAQUES
+    cover: './assets/mito_book/INGLES/CM_calendario/portada11.png',
+    audio: './assets/mito_book/INGLES/CM_calendario/audio11.mp3',
+    page: './assets/mito_book/INGLES/CM_calendario/index11.html'
   },
   {
     file: 'targets.mind',
@@ -1061,8 +1072,9 @@ window.READMIND_TARGETS = [
     name: 'DECEMBER',
     book: 'Mythological Colors',
     description: 'We found it! Discover the december calendar.',
-    image: './assets/almanaque/EN/december.jpg',
-    url: URL_ALMANAQUES
+    cover: './assets/mito_book/INGLES/CM_calendario/portada12.png',
+    audio: './assets/mito_book/INGLES/CM_calendario/audio12.mp3',
+    page: './assets/mito_book/INGLES/CM_calendario/index12.html'
   },
   {
     file: 'targets.mind',
@@ -1070,8 +1082,9 @@ window.READMIND_TARGETS = [
     name: 'CALENDARS',
     book: 'Mythological Colors',
     description: 'We found it! Visit the website to discover all the calendars.',
-    image: './assets/almanaque/EN/calendars.jpg',
-    url: URL_ALMANAQUES
+    cover: './assets/mito_book/INGLES/CM_calendario/portada13.png',
+    audio: './assets/mito_book/INGLES/CM_calendario/audio13.mp3',
+    page: './assets/mito_book/INGLES/CM_calendario/index13.html'
   }
 ];
 
