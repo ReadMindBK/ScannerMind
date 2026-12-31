@@ -1107,9 +1107,9 @@ window.READMIND_TARGETS = [
     book: 'Mythological Colors',
     description: 'We found it! Visit the website to discover all the calendars.',
     image: './assets/mito/100.jpg',
-    cover: './assets/mito_book/INGLES/CM_calendario/Calendario/portada.jpg',
-    audio: './assets/mito_book/INGLES/CM_calendario/Calendario/audio.mp3',
-    page: './assets/mito_book/INGLES/CM_calendario/Calendario/index.html'
+    cover: './assets/mito_book/INGLES/CM_calendario/portada13.jpg',
+    audio: './assets/mito_book/INGLES/CM_calendario/audio13.mp3',
+    page: './assets/mito_book/INGLES/CM_calendario/index13.html'
   }
 ];
 
