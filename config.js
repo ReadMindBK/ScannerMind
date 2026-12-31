@@ -557,9 +557,9 @@ window.READMIND_TARGETS = [
     book: 'Colores Mitológicos',
     description: '¡Lo encontramos! Entrá para descargar el calendario mensual.',
     image: './assets/mito/50.jpg',
-    cover: './assets/mito_book/CM_calendario/Calendario/portada.jpg',
-    audio: './assets/mito_book/CM_calendario/Calendario/audio.mp3',
-    page: './assets/mito_book/CM_calendario/Calendario/index.html'
+    cover: './assets/mito_book/CM_calendario/portada12.jpg',
+    audio: './assets/mito_book/CM_calendario/audio12.mp3',
+    page: './assets/mito_book/CM_calendario/index12.html'
   },
   {
     file: 'targets.mind',
