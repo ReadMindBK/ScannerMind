@@ -557,7 +557,7 @@ window.READMIND_TARGETS = [
     book: 'Colores Mitológicos',
     description: '¡Lo encontramos! Entrá para descargar el calendario mensual.',
     image: './assets/mito/50.jpg',
-    cover: './assets/mito_book/CM_calendario/Calendario/portada.png',
+    cover: './assets/mito_book/CM_calendario/Calendario/portada.jpg',
     audio: './assets/mito_book/CM_calendario/Calendario/audio.mp3',
     page: './assets/mito_book/CM_calendario/Calendario/index.html'
   },
@@ -1107,7 +1107,7 @@ window.READMIND_TARGETS = [
     book: 'Mythological Colors',
     description: 'We found it! Visit the website to discover all the calendars.',
     image: './assets/mito/100.jpg',
-    cover: './assets/mito_book/INGLES/CM_calendario/Calendario/portada.png',
+    cover: './assets/mito_book/INGLES/CM_calendario/Calendario/portada.jpg',
     audio: './assets/mito_book/INGLES/CM_calendario/Calendario/audio.mp3',
     page: './assets/mito_book/INGLES/CM_calendario/Calendario/index.html'
   }
