@@ -254,6 +254,15 @@
     --final-pergamino-ancho: 28%;
     --final-pergamino-alto: auto;
 
+    /* ==================================================================
+       CALENDARIO - BOTÓN INVISIBLE
+    ================================= */
+
+    --calendario-boton-x: 30%;
+    --calendario-boton-y: 49%;
+    --calendario-boton-ancho: 40%;
+    --calendario-boton-alto: 25%;
+
 }
 
 
@@ -298,6 +307,28 @@ body {
     display: block;
     width: 100%;
     height: auto;
+}
+
+
+/* =================================
+   CALENDARIO - BOTÓN INVISIBLE
+================================= */
+
+#botonDescargarCalendario {
+    position: absolute;
+    left: var(--calendario-boton-x);
+    top: var(--calendario-boton-y);
+    transform: translate(-50%, -50%);
+    width: var(--calendario-boton-ancho);
+    height: var(--calendario-boton-alto);
+    background: transparent;
+    border: none;
+    outline: none;
+    padding: 0;
+    margin: 0;
+    cursor: pointer;
+    z-index: 10;
+    -webkit-tap-highlight-color: transparent;
 }
 
 
@@ -484,7 +515,7 @@ body {
 
 #continuar1 {
     left: 28%;
-    top: 92.5%;
+    top: 91%;
     width: 44%;
     height: 6%;
 }
@@ -1073,6 +1104,24 @@ button:focus-visible {
 
 
 <!-- ==================================
+     CALENDARIO
+================================== -->
+
+<div id="pantallaCalendario" class="pantalla">
+
+    <img src="calendario.jpg"
+         class="imagen-pantalla"
+         alt="Calendario">
+
+    <button id="botonDescargarCalendario"
+            type="button"
+            aria-label="Descargar calendario">
+    </button>
+
+</div>
+
+
+<!-- ==================================
      DIPLOMA 2 - NOMBRE
 ================================== -->
 
@@ -1271,21 +1320,7 @@ button:focus-visible {
 // ======================================
 
 const CLAVE_CORRECTA = "GRANDILOCUENCIA";
-
-// Vibraciones configurables (milisegundos).
-// Cada número es duración; los valores alternados son pausas.
-const VIBRACION_CLAVE_CORRECTA = [200];
-const VIBRACION_DIPLOMA_ENTREGADO = [200, 60, 200];
-
-function vibrarDispositivo(patron) {
-    try {
-        if (typeof navigator !== "undefined" && typeof navigator.vibrate === "function") {
-            navigator.vibrate(patron);
-        }
-    } catch (error) {
-        console.log("La vibración no está disponible en este dispositivo.", error);
-    }
-}
+const CLAVE_CALENDARIO = "RGLQTCSJVPZY";
 
 const AUDIOS = {
 
@@ -1452,11 +1487,6 @@ function mostrarPantalla(id, audio = null) {
 
     document.getElementById(id).classList.add("activa");
 
-    // Una vibración al llegar a la pantalla final de entrega del diploma.
-    if (id === "pantalla5") {
-        vibrarDispositivo(VIBRACION_DIPLOMA_ENTREGADO);
-    }
-
     audioActual.pause();
     audioActual.currentTime = 0;
     audioActual.onended = null;
@@ -1600,31 +1630,65 @@ document.getElementById("botonVerificar").addEventListener("click", () => {
     const ingresada = normalizarClave(campoClave.value);
 
     const correcta = normalizarClave(CLAVE_CORRECTA);
+    const calendario = normalizarClave(CLAVE_CALENDARIO);
 
-    if (Array.from(ingresada).length !== 15) {
+    // CLAVE DE 12 LETRAS: ABRIR CALENDARIO
+    if (ingresada === calendario) {
 
-        mostrarError();
+        mensajeError.classList.remove("visible");
+
+        mostrarPantalla("pantallaCalendario");
+
+        window.scrollTo({ top: 0, behavior: "instant" });
+
         return;
 
     }
 
-    if (ingresada !== correcta) {
+    // CLAVE DE 15 LETRAS: CONTINUAR CON EL DIPLOMA
+    if (ingresada === correcta) {
 
-        mostrarError();
+        mensajeError.classList.remove("visible");
+
+        reiniciarDatosDiploma();
+
+        fechaDiploma = new Date().toLocaleDateString("es-AR");
+
+        mostrarPantalla("pantalla1", "felicitaciones");
+
         return;
 
     }
 
+    mostrarError();
+
+});
+
+
+// ======================================
+// CALENDARIO
+// DESCARGAR Y VOLVER AL INICIO
+// ======================================
+
+document.getElementById("botonDescargarCalendario")
+.addEventListener("click", () => {
+
+    const enlace = document.createElement("a");
+
+    enlace.href = "calendario_cm.jpg";
+    enlace.download = "calendario_cm.jpg";
+
+    document.body.appendChild(enlace);
+    enlace.click();
+    document.body.removeChild(enlace);
+
+    // Regresar a la caja para ingresar otra clave.
+    campoClave.value = "";
     mensajeError.classList.remove("visible");
 
-    // Confirmación háptica al ingresar correctamente la clave de 15 letras.
-    vibrarDispositivo(VIBRACION_CLAVE_CORRECTA);
+    mostrarPantalla("pantallaInicial");
 
-    reiniciarDatosDiploma();
-
-    fechaDiploma = new Date().toLocaleDateString("es-AR");
-
-    mostrarPantalla("pantalla1", "felicitaciones");
+    window.scrollTo({ top: 0, behavior: "instant" });
 
 });
 
